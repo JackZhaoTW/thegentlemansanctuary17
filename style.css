@@ -5,8 +5,8 @@
             padding: 0;
         }
         body {
-            font-family: 'times new roman', 'Noto Serif TC', serif;
-            background-color: #142639;
+            font-family: 'Spectral', 'Arial', serif;
+            background-color: rgb(20, 38, 57);
             color: #e5e5e5;
             min-height: 100vh;
             padding-bottom: 60px;
@@ -21,7 +21,7 @@
         /* 1. 頂部 Header & Logo 區塊 */
         header {
             text-align: center;
-            padding: 50px 20px 20px;
+            padding: 15px 20px 20px;
             background: linear-gradient(180deg, rgba(30,30,35,0.8) 50%, rgba(15,15,17,0) 100%);
         }
         /* 頂部 LINE 優惠公告列 */
@@ -45,25 +45,25 @@
             background-color: #5d7791; /* 滑鼠移過去時稍微變亮 */
         }
         .logo {
-            position: Block;
-            margin: 15px auto 15px auto;
+            display: block;
+            margin-top: 20px 0 0 32px;
             max-width: 120px;
             height: auto;
             z-index: 1000;
             border-radius: 50%;
         }
         .brand-title {
-            font-family: 'Modern Antiqua', 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             font-size: 3rem;
             letter-spacing: 5px;
-            color: #dbdbdb;
+            color: rgba(219, 219, 219);
             font-weight: 700;
             margin-bottom: 8px;
         }
         .brand-subtitle {
-            font-family: 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Arial', serif;
             font-size: 1.25rem;
-            color: #a3abb4;
+            color: rgba(163, 171, 180);
             letter-spacing: 2px;
         }
 
@@ -78,13 +78,13 @@
             max-width: 800px;
         }
         .tab-btn {
-            background: #4a5f74;
-            color: #efe9d7;
-            border: 1px solid #a3abb4;
+            background: rgba(74, 95, 116);
+            color: rgba(239, 233, 215);
+            border: 1px solid rgba(163, 171, 180);
             padding: 10px 22px;
             border-radius: 30px;
             cursor: pointer;
-            font-family: 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             font-size: 0.95rem;
             letter-spacing: 1px;
             transition: all 0.3s ease;
@@ -95,10 +95,10 @@
         }
         /* 被選中時的高亮狀態 */
         .tab-btn.active {
-            background: #a3abb4;
-            color: #142639;
+            background: rgba(163, 171, 180);
+            color: rgba(20, 38, 57);
             font-weight: bold;
-            border-color: #a3abb4;
+            border-color: rgba(163, 171, 180);
             box-shadow: 0 4px 15px rgba(212, 175, 55, 0.15);
         }
 
@@ -119,16 +119,16 @@
 
         /* 4. 單一酒款卡片 */
         .card {
-            background: #4a5f74;
+            background: rgba(74, 95, 116);
             border-radius: 12px;
             overflow: hidden;
-            border: 1px solid #2a2a30;
+            border: 1px solid rgba(42, 42, 48);
             transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
         }
         .card:hover {
             transform: translateY(-8px);
             box-shadow: 0 12px 25px rgba(212, 175, 55, 0.1);
-            border-color: #dbdbdb;
+            border-color: rgba(219, 219, 219);
         }
         
         /* 隱藏不符合篩選條件的卡片 */
@@ -143,7 +143,7 @@
         .card-img-wrap {
             width: 100%;
             height: 320px;
-            background-color: #4a5f74;
+            background-color: rgba(74, 95, 116);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -165,7 +165,7 @@
             padding: 20px;
         }
         .card-tag {
-            font-family: 'Modern Antiqua', 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             font-size: 0.75rem;
             color: #d4af37;
             text-transform: uppercase;
@@ -173,7 +173,7 @@
             margin-bottom: 6px;
         }
         .card-title {
-            font-family: 'Modern Antiqua', 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             font-size: 1.3rem;
             color: #efe9d7;
             margin-bottom: 10px;
@@ -181,7 +181,7 @@
             font-weight: 500;
         }
         .card-desc {
-            font-family: 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Cormorant Garamond', 'Arial', serif;
             font-size: 1rem;
             color: #dbdbdb;
             letter-spacing: 1px;
@@ -202,7 +202,7 @@
             transition: opacity 0.4s ease;
         }
         .age-modal-box {
-        background-color: #142639;
+        background-color: rgb(20, 38, 57);
         border: 1px solid #333;
         border-radius: 12px;
         padding: 40px;
@@ -214,7 +214,7 @@
         }
 
         .age-modal-box h2 {
-            font-family: 'Modern Antiqua', 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             color: #d4af37; /* 經典香檳金 */
             font-size: 1.5rem;
             letter-spacing: 2px;
@@ -222,14 +222,14 @@
         }
 
         .age-warning-title {
-            font-family: 'Modern Antiqua', 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             color: #fff;
             font-size: 1.1rem;
             margin-bottom: 15px;
         }
 
         .age-desc {
-            font-family: 'Modern Antiqua', 'times new roman', 'Noto Serif TC', serif;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             color: #aaa;
             font-size: 0.9rem;
             line-height: 1.6;
@@ -252,33 +252,33 @@
         }
 
         .age-btn.accept {
-            background-color: #d4af37;
-            color: #111;
+            background-color: rgba(212, 175, 55);
+            color: rgba(17, 17, 17);
             font-weight: bold;
         }
 
         .age-btn.accept:hover {
-            background-color: #e5c158;
+            background-color: rgba(229, 193, 88);
             transform: translateY(-2px);
         }
 
         .age-btn.decline {
             background-color: transparent;
-            color: #888;
-            border: 1px solid #444;
+            color: rgba(136, 136, 136);
+            border: 1px solid rgba(68, 68, 68);
         }
 
         .age-btn.decline:hover {
-            background-color: #222;
-            color: #fff;
+            background-color: rgba(34, 34, 34);
+            color: rgba(255, 255, 255);
         }
         /* ================= 2. 右側懸浮詢價按鈕樣式 ================= */
         .float-inquiry-btn {
         position: fixed;
         right: 30px;
         bottom: 80px;
-        background-color: #a3abb4; /* 金色系呼應品牌 */
-        color: #142639; /* 深色文字 */
+        background-color: rgba(163, 171, 180); /* 金色系呼應品牌 */
+        color: rgba(20, 38, 57); /* 深色文字 */
         padding: 12px 20px;
         border-radius: 50px;
         /* 🔥 關鍵：讓裡面所有東西（圖示 + 文字）強制左右排列並垂直置中 */
@@ -296,7 +296,7 @@
 
         .float-inquiry-btn:hover {
             transform: translateY(-4px);
-            background-color: #e5c158;
+            background-color: rgba(229, 193, 88);
             box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
         }
 
@@ -354,7 +354,7 @@
             position: absolute;
             top: 20px;
             right: 30px;
-            color: #d4af37;
+            color: rgba(212, 175, 55);
             font-size: 40px;
             font-weight: bold;
             cursor: pointer;
@@ -363,7 +363,7 @@
         }
 
         .lightbox-close:hover {
-            color: #fff;
+            color: rgba(255, 255, 255);
         }
 
         /* 讓產品卡片內的圖片游標變成放大鏡 */
@@ -374,11 +374,11 @@
         
         /* 網頁底部 Footer */
         .site-footer {
-        background-color: #4a5f74;
-        color: #a3abb4;
+        background-color: rgba(74, 95, 116);
+        color: rgba(163, 171, 180);
         padding: 50px 20px 75px 20px;
         margin-top: 60px;
-        border-top: 1px solid #3a362e;
+        border-top: 1px solid rgba(58, 54, 46);
         width: 100%;
         box-sizing: border-box;
         }
@@ -410,7 +410,7 @@
         }
 
         .footer-title {
-        color: #142639;
+        color: rgba(20, 38, 57);
         font-size: 20px;
         margin: 0 0 15px 0;
         letter-spacing: 1px;
@@ -419,14 +419,14 @@
         .footer-about p {
         font-size: 15px;
         line-height: 1.8;
-        color: #a3abb4;
+        color: rgba(163, 171, 180);
         margin: 0;
         }
 
         .footer-info p {
         font-size: 15px;
         line-height: 1.8;
-        color: #a3abb4;
+        color: rgba(163, 171, 180);
         margin: 0;
         }
 
@@ -436,15 +436,15 @@
         margin: 0;
         font-size: 15px;
         line-height: 1.9;
-        color: #a3abb4;
+        color: rgba(163, 171, 180);
         }
         .footer-details a {
-        color: #a3abb4;          /* 跟其他文字一樣的暖灰米色，想改金色可用 #d4af37 */
+        color: rgba(163, 171, 180);          /* 跟其他文字一樣的暖灰米色，想改金色可用 #d4af37 */
         text-decoration: none;   /* 拿掉預設底線；想保留底線就刪掉這行 */
         }
 
         .footer-details a:hover {
-        color: #d4af37;          /* 滑鼠移過去變金色 */
+        color: rgba(212, 175, 55);          /* 滑鼠移過去變金色 */
         text-decoration: underline;
         }
 
@@ -462,8 +462,8 @@
         width: 42px;
         height: 42px;
         border-radius: 50%;
-        background-color: #142639;
-        color: #dbdbdb;
+        background-color: rgba(20, 38, 57);
+        color: rgba(219, 219, 219);
         text-decoration: none;
         font-size: 12px;
         font-weight: bold;
@@ -472,8 +472,8 @@
         }
 
         .social-circle:hover {
-        background-color: #d4af37;
-        color: #141413;
+        background-color: rgba(212, 175, 55);
+        color: rgba(20, 20, 19);
         transform: translateY(-2px);
         }
 
@@ -482,10 +482,10 @@
         max-width: 1100px;
         margin: 40px auto 0 auto;
         padding-top: 20px;
-        border-top: 1px solid #142639;
+        border-top: 1px solid rgba(20, 38, 57);
         text-align: right;
         font-size: 14px;
-        color: #142639;
+        color: rgba(20, 38, 57);
         }
 
         
@@ -494,12 +494,9 @@
          @media screen and (max-width: 768px) {
             /* 1. 讓整體容器左右有呼吸空間，不貼齊螢幕邊緣 */
             .logo {
-                position: fixed;
-                top: 12px;
-                left: 12px;
-                max-width: 50px;
+                Margin: 14px 0 0 16px;
+                max-width: 56px;
                 height: auto;
-                Z-index: 1000;
             }
             .brand-title {
                 font-size: 1.8rem;
