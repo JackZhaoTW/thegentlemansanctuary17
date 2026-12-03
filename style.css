@@ -5,7 +5,7 @@
             padding: 0;
         }
         body {
-            font-family: 'Spectral', 'Arial', serif;
+            font-family: 'Montserrat', 'Sawaraibi Mincho', 'Arial', serif;
             background-color: rgb(20, 38, 57);
             color: #e5e5e5;
             min-height: 100vh;
@@ -18,87 +18,88 @@
             -ms-user-select: none;     /* IE10+ */
             user-select: none;         /* 標準語法 */
         }   
-        /* 1. 頂部 Header & Logo 區塊 */
-        .header {
-            text-align: center;
-            padding: 15px 20px 20px;
-            background:linear-gradient(180deg, rgba(30, 30, 35, 0.8) 50%, rgba(15, 15, 17, 0) 100%);
-        }
+        
         /* 頂部 LINE 優惠公告列 */
         .top-promo-bar {
-            display: block;
+            top: 0;
             width: 100%;
             background-color: #4a5f74;
             color: #d4af37;
             text-align: center;
             text-decoration: none;
+            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
             font-size: 14px;
             letter-spacing: 1px;
-            padding: 10px 15px;
+            Padding: 10px 15px;
             box-sizing: border-box;
             transition: background-color 0.2s ease;
-            position: relative;
+            position: fixed;
             z-index: 1000;
         }
-
         .top-promo-bar:hover {
             background-color: #5d7791; /* 滑鼠移過去時稍微變亮 */
         }
+        /* 頂部 Header 區塊 */
         .top-header-wrap {
             position: relative;
-            min-height: 180px;
+            height: 200px;
+            width: 100%;
             background: linear-gradient(180deg, rgba(30, 30, 35, 0.8) 50%, rgba(15, 15, 17, 0) 100%);
-            max-width: 100%;
         }
-        .logo {
+        .top-header-wrap header h1 {
             position: absolute;
-            top: 50%;
-            left: min(30px, 2vw);
-            transform: translateY(-50%);
-            max-width: min(150px, 25vw);
-            height: auto;
-            border-radius: 50%;
-            margin: 0;
-        }
-        .top-header-wrap header{
-            position: absolute;
-            top: 50%;
+            top: 50px;
             left: 50%;
-            transform: translate(-50%, -50%);
-            width: calc(100% - min(300px,28vw)); /* 預留 LOGO 左側空間，避免文字被遮住 */
-            text-align: center;
+            transform: translateX(-50%);
+            line-height: 1;
+            background-image: url('images/logo-horizontal.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            width: 400px;
+            height: 100%;
+            text-indent: -9999px; /* 隱藏文字，保留 SEO 與可訪問性 */
         }
-        .brand-title {
-            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
-            font-size: min(3rem, 4.2vw);
-            letter-spacing: clamp(1px, 0.35vw, 5px);
-            color: rgba(219, 219, 219);
-            font-weight: 700;
-            margin-bottom: 8px;
-            line-height: 1.25;
-        }
-        .brand-subtitle {
+        .restaurant-contact a{
             font-family: 'Spectral', 'Arial', serif;
-            font-size: 1.25rem;
+            text-decoration: none; 
+            position: absolute;
+            top: 75px;
+            right: 25px;
+            font-size: min(1rem, 2.5vw);
             color: rgba(163, 171, 180);
-            letter-spacing: 2px;
+            letter-spacing: clamp(2px, 0.5vw, 5px);
+        }
+        .restaurant-contact a:hover {
+            color: rgba(212, 175, 55);
+        }
+        .curator {
+        font-family: 'Spectral', 'Arial', serif;
+        text-decoration: none;
+        position: absolute;
+        bottom: 25px;
+        right: 25px;
+        font-size: min(1rem, 2.5vw);
+        color: rgba(163, 171, 180);
+        letter-spacing: clamp(2px, 0.5vw, 5px);
         }
 
-        /* 2. 分類頁籤列 (Tabs) */
+        /* 分類頁籤列 (Tabs) */
         .tabs-container {
             display: flex;
             justify-content: center;
-            gap: 12px;
+            align-items: center;
+            gap: 16px;
             flex-wrap: wrap;
             margin: 30px auto 20px;
             padding: 0 20px;
-            max-width: 800px;
+            max-width: 1440px;
         }
         .tab-btn {
             background: rgba(74, 95, 116);
             color: rgba(239, 233, 215);
             border: 1px solid rgba(163, 171, 180);
-            padding: 10px 22px;
+            padding: 10px 15px;
             border-radius: 30px;
             cursor: pointer;
             font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
@@ -107,8 +108,9 @@
             transition: all 0.3s ease;
         }
         .tab-btn:hover {
-            color: #fff;
+            color:  rgb(20, 38, 57);
             border-color: #dbdbdb;
+            font-weight: bold;
         }
         /* 被選中時的高亮狀態 */
         .tab-btn.active {
@@ -123,11 +125,13 @@
         .container {
             max-width: 1200px;
             margin: 20px auto 0;
-            padding: 0 20px;
+            padding: 0px 20px;
         }
         .product-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr); /* 4 欄網格 */
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+
             gap: 30px;
             /* 🔥 關鍵秘訣：限制整個網格區塊的最大寬度，並讓它置中！ */
             max-width: 1290px; /* 剛好可以完美容納 4 個卡片 + 間距 (300px * 4 + 30px * 3) */
@@ -137,6 +141,8 @@
         /* 4. 單一酒款卡片 */
         .card {
             background: rgba(74, 95, 116);
+            min-width: 240px;
+            max-width: 240px;
             border-radius: 12px;
             overflow: hidden;
             border: 1px solid rgba(42, 42, 48);
@@ -158,20 +164,22 @@
         }
 
         .card-img-wrap {
-            width: 100%;
+            width: 240px;
             height: 320px;
             background-color: rgba(74, 95, 116);
             display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            padding: 8px 6px ;
+            position: relative;
+            top: 0px;    
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 8px 8px 0 8px;
+            
         }
         .card-img-wrap img {
             width: 100%;
             height: 100%;
             border-radius: 12px;
-            object-fit: cover;
+            object-fit: fill;
             transition: transform 0.5s ease;
         }
         .card:hover .card-img-wrap img {
@@ -182,7 +190,7 @@
             padding: 20px;
         }
         .card-tag {
-            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
+            font-family: 'Spectral', 'Sawarabi Mincho', 'Arial', serif;
             font-size: 0.75rem;
             color: #d4af37;
             text-transform: uppercase;
@@ -190,7 +198,7 @@
             margin-bottom: 6px;
         }
         .card-title {
-            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
+            font-family: 'Spectral', 'Sawarabi Mincho', 'Arial', serif;
             font-size: 1.3rem;
             color: #efe9d7;
             margin-bottom: 10px;
@@ -231,7 +239,7 @@
         }
 
         .age-modal-box h2 {
-            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
+            font-family: 'Spectral', 'Sawarabi Mincho', 'Arial', serif;
             color: #d4af37; /* 經典香檳金 */
             font-size: 1.5rem;
             letter-spacing: 2px;
@@ -239,14 +247,14 @@
         }
 
         .age-warning-title {
-            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
+            font-family: 'Spectral', 'Sawarabi Mincho', 'Arial', serif;
             color: #fff;
             font-size: 1.1rem;
             margin-bottom: 15px;
         }
 
         .age-desc {
-            font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
+            font-family: 'Spectral', 'Sawarabi Mincho', 'Arial', serif;
             color: #aaa;
             font-size: 0.9rem;
             line-height: 1.6;
@@ -293,22 +301,23 @@
         .float-inquiry-btn {
         position: fixed;
         right: 30px;
-        bottom: 80px;
+        bottom: 90px;
         background-color: rgba(163, 171, 180); /* 金色系呼應品牌 */
         color: rgba(20, 38, 57); /* 深色文字 */
         padding: 12px 20px;
         border-radius: 50px;
         /* 🔥 關鍵：讓裡面所有東西（圖示 + 文字）強制左右排列並垂直置中 */
-        display: flex;
-        align-items: center;
-        gap: 8px; /* 圖示跟文字之間的間距 */
+        display: inline-flex;
+        align-items: center;/* 垂直置中 */
+        justify-content: center; /* 水平置中 */
+        gap: 10px; /* 圖示跟文字之間的間距 */
     
         text-decoration: none;
-        font-weight: bold;
         box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
         z-index: 999;
         transition: all 0.3s ease;
-        font-family: 'Noto Serif TC', serif;
+        font-family: 'Sawarabi Mincho', serif;
+        line-height: 1;
         }
 
         .float-inquiry-btn:hover {
@@ -318,15 +327,20 @@
         }
 
         .inquiry-icon {
-            width: 20px;   /* 限制圖示寬度與字高相符 */
-            height: 20px;  /* 限制圖示高度 */
+            width: 22px;   /* 限制圖示寬度與字高相符 */
+            height: 22px;  /* 限制圖示高度 */
             object-fit: contain; /* 確保圖片不變形 */
             display: block;
+            flex-shrink: 0; /* 防止圖示被壓縮 */
         }
 
         .inquiry-text {
             letter-spacing: 1px;
+            line-height: 1;
+            display: inline-block;
         }
+
+        /* ================= 3. 底部固定警語樣式 ================= */
         .fixed-footer-warning {
         position: fixed;
         bottom: 0;
@@ -401,13 +415,13 @@
         }
 
         .footer-container {
-        max-width: 1100px;
+        max-width: 1440px;
         margin: 0 auto;
         display: flex;
         justify-content: space-between;
         align-items: flex-start;
         flex-wrap: wrap;
-        gap: 40px;
+        gap: 80px;
         }
 
         /* 三個欄位的基礎設定 */
@@ -496,11 +510,11 @@
 
         /* 底部版權列 */
         .footer-bottom {
-        max-width: 1100px;
+        max-width: 1440px;
         margin: 40px auto 0 auto;
         padding-top: 20px;
         border-top: 1px solid rgba(20, 38, 57);
-        text-align: right;
+        text-align: center;
         font-size: 14px;
         color: rgba(20, 38, 57);
         }
@@ -509,40 +523,102 @@
 
         /* ================= 手機版響應式優化 (iPhone RWD) ================= */
          @media screen and (max-width: 768px) {
-            /* 1. 讓整體容器左右有呼吸空間，不貼齊螢幕邊緣 */
-            .logo {
-                top: 14px !important;
-                left: 16px !important;
-                transform: none !important;
-                margin: 0 !important;
-                max-width: 56px !important;
+            /* 1. 頂部公告列固定在最上方 */
+            .top-promo-bar {
+                top: 0 !important;
+                left: 0 !important;
+                font-size: 12px !important;
+                padding: 8px 10px !important;
+            }
+
+            /* 2. 手機版 Header 改為垂直排列，避免絕對定位互相重疊 */
+            .top-header-wrap {
                 height: auto !important;
+                padding: 56px 16px 20px !important; /* 上方預留給 top-promo-bar 的空間 */
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center !important;
             }
-            .brand-title {
-                font-size: 1.8rem !important;
-                letter-spacing: 1px !important;
-                font-weight: 700 !important;
+
+            .top-header-wrap header {
+                width: 100% !important;
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+                gap: 8px !important;
             }
-            .brand-subtitle {
-                font-size: 1rem !important;
-                letter-spacing: 1px !important;
-            }   
-            .container {
-                padding: 0 15px !important;
+
+            .top-header-wrap header h1 {
+                position: static !important;
+                transform: none !important;
+                width: 240px !important;
+                height: 80px !important;
+                margin: 0 auto 4px !important;
+            }
+
+            .brand-info {
+                list-style: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+
+            .restaurant-contact a,
+            .curator {
+                position: static !important;
+                display: block !important;
+                font-size: 0.85rem !important;
+                letter-spacing: 1.5px !important;
+            }
+
+            /* 3. 分類頁籤列微調 */
+            .tabs-container {
+                margin: 16px auto !important;
+                padding: 0 12px !important;
+                gap: 8px !important;
+            }
+
+            .tab-btn {
+                padding: 8px 12px !important;
+                font-size: 0.85rem !important;
             }
 
             /* 2. 將酒款網格從電腦的 4 欄改為手機的 1 欄或 2 欄 */
+           .container {
+                padding: 0 16px !important;
+            }
+
             .product-grid {
-                grid-template-columns: repeat(1, 1fr) !important; /* 想要每行 1 張圖改為 1，若想每行 2 張可改為 2 */
-                gap: 20px !important;/* 手機上的卡片間距稍微縮小 */
-                padding: 0 15px !important;
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+                gap: 20px !important;
+                padding: 0 !important;
+            }
+
+            .card {
+                width: 100% !important;
+                max-width: 340px !important; /* 單欄時讓卡片比例好看、不致過寬 */
+                min-width: 0 !important;
+            }
+
+            .card-img-wrap {
+                width: 100% !important;
+                height: 300px !important;
+                position: static !important;
+                transform: none !important;
+                padding: 10px 10px 0 10px !important;
+            }
+
+            .card-img-wrap img {
+                object-fit: contain !important;
             }
 
             /* 3. 調整底部固定警語在手機上的字體大小，避免換行太醜 */
             .fixed-footer-warning {
-                font-size: 1.2rem !important; /* 縮小字體 */
-                padding: 6px 10px !important;
-                letter-spacing: 1px !important; /* 縮小字間距 */
+                font-size: 1rem !important; /* 縮小字體 */
+                padding: 8px 10px !important;
+                letter-spacing: 2px !important; /* 縮小字間距 */
                 line-height: 1.3 !important;
                 white-space: nowrap; /* 盡可能保持單行不任意斷行 */
                 overflow: hidden;
@@ -551,35 +627,50 @@
 
             /* 4. 調整右下角懸浮按鈕在手機上的位置，避免檔到太多內容 */
             .float-inquiry-btn {
-                right: 15px !important;
-                bottom: 80px !important;
-                padding: 8px 14px !important;
-                font-size: 0.8rem !important;
+                right: 16px !important;
+                bottom: 52px !important;
+                padding: 10px 16px !important;
+                font-size: 0.85rem !important;
              }
-            /* 🔥 2. 大圖 Lightbox 在 iPhone / 手機上的尺寸限制（關鍵！） */
+            
+             /* 🔥 2. 大圖 Lightbox 在 iPhone / 手機上的尺寸限制（關鍵！） */
             .lightbox-content {
                 max-width: 90vw !important;  /* 寬度最多只佔手機螢幕的 90% */
                 max-height: 75vh !important; /* 高度最多只佔手機螢幕的 75%，留出上下呼吸空間 */
                 object-fit: contain !important; /* 確保酒瓶圖片按比例縮放、絕不變形 */
             }
 
+            
             /* 🔥 3. 手機版右上角關閉按鈕（×）的位置與大小微調 */
             .lightbox-close {
                 top: 15px !important;
                 right: 20px !important;
                 font-size: 36px !important;
             }
-            .footer-container {
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            gap: 30px;
+            
+            /* 8. Footer 三欄改為直向置中排列 */
+            .site-footer {
+                padding: 40px 20px 65px;
             }
+            .footer-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 32px;
+            }
+
+            .footer-col {
+                width: 100%;
+                min-width: 0;
+            }
+
             .footer-social {
                 justify-content: center;
             }
+
             .footer-bottom {
+                margin-top: 28px;
                 text-align: center;
-                font-size: 14px;
+                font-size: 13px;
             }
-       }
+        }
