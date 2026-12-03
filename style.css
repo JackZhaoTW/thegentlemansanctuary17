@@ -19,13 +19,13 @@
             user-select: none;         /* 標準語法 */
         }   
         /* 1. 頂部 Header & Logo 區塊 */
-        header {
+        .header {
             text-align: center;
             padding: 15px 20px 20px;
-            background: linear-gradient(180deg, rgba(30,30,35,0.8) 50%, rgba(15,15,17,0) 100%);
+            background:linear-gradient(180deg, rgba(30, 30, 35, 0.8) 50%, rgba(15, 15, 17, 0) 100%);
         }
         /* 頂部 LINE 優惠公告列 */
-            .top-promo-bar {
+        .top-promo-bar {
             display: block;
             width: 100%;
             background-color: #4a5f74;
@@ -44,21 +44,38 @@
         .top-promo-bar:hover {
             background-color: #5d7791; /* 滑鼠移過去時稍微變亮 */
         }
+        .top-header-wrap {
+            position: relative;
+            min-height: 180px;
+            background: linear-gradient(180deg, rgba(30, 30, 35, 0.8) 50%, rgba(15, 15, 17, 0) 100%);
+            max-width: 100%;
+        }
         .logo {
-            display: block;
-            margin-top: 20px 0 0 32px;
-            max-width: 120px;
+            position: absolute;
+            top: 50%;
+            left: min(30px, 2vw);
+            transform: translateY(-50%);
+            max-width: min(150px, 25vw);
             height: auto;
-            z-index: 1000;
             border-radius: 50%;
+            margin: 0;
+        }
+        .top-header-wrap header{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: calc(100% - min(300px,28vw)); /* 預留 LOGO 左側空間，避免文字被遮住 */
+            text-align: center;
         }
         .brand-title {
             font-family: 'Spectral', 'Sawaraibi Mincho', 'Arial', serif;
-            font-size: 3rem;
-            letter-spacing: 5px;
+            font-size: min(3rem, 4.2vw);
+            letter-spacing: clamp(1px, 0.35vw, 5px);
             color: rgba(219, 219, 219);
             font-weight: 700;
             margin-bottom: 8px;
+            line-height: 1.25;
         }
         .brand-subtitle {
             font-family: 'Spectral', 'Arial', serif;
@@ -494,21 +511,24 @@
          @media screen and (max-width: 768px) {
             /* 1. 讓整體容器左右有呼吸空間，不貼齊螢幕邊緣 */
             .logo {
-                Margin: 14px 0 0 16px;
-                max-width: 56px;
-                height: auto;
+                top: 14px !important;
+                left: 16px !important;
+                transform: none !important;
+                margin: 0 !important;
+                max-width: 56px !important;
+                height: auto !important;
             }
             .brand-title {
-                font-size: 1.8rem;
-                letter-spacing: 1px;
-                font-weight: 700;
+                font-size: 1.8rem !important;
+                letter-spacing: 1px !important;
+                font-weight: 700 !important;
             }
             .brand-subtitle {
-                font-size: 1rem;
-                letter-spacing: 1px;
+                font-size: 1rem !important;
+                letter-spacing: 1px !important;
             }   
             .container {
-                padding: 0 15px;
+                padding: 0 15px !important;
             }
 
             /* 2. 將酒款網格從電腦的 4 欄改為手機的 1 欄或 2 欄 */
