@@ -123,7 +123,7 @@
 
         /* 3. 酒款序列展示區 (Grid 排版) */
         .container {
-            max-width: 1200px;
+            max-width: 1440px;
             margin: 20px auto 0;
             padding: 0px 20px;
         }
@@ -355,7 +355,7 @@
         letter-spacing: 40px;
         border-top: 1px solid #2a2a30;
         z-index: 888; /* 確保在一般內容之上，但不會蓋過右下角的 LINE 懸浮按鈕 (z-index: 999) */
-        font-family: 'Noto Serif TC', serif;
+        font-family: 'Wasarabi Mincho', serif;
         }
         /* ================= 大圖 Lightbox 樣式 ================= */
         .lightbox-overlay {
@@ -620,9 +620,9 @@
                 padding: 8px 10px !important;
                 letter-spacing: 2px !important; /* 縮小字間距 */
                 line-height: 1.3 !important;
-                white-space: nowrap; /* 盡可能保持單行不任意斷行 */
-                overflow: hidden;
-                text-overflow: ellipsis;
+                white-space: nowrap !important; /* 盡可能保持單行不任意斷行 */
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
             }
 
             /* 4. 調整右下角懸浮按鈕在手機上的位置，避免檔到太多內容 */
@@ -650,27 +650,27 @@
             
             /* 8. Footer 三欄改為直向置中排列 */
             .site-footer {
-                padding: 40px 20px 65px;
+                padding: 40px 20px 65px !important;
             }
             .footer-container {
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-                gap: 32px;
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center !important;
+                gap: 32px !important;
             }
 
             .footer-col {
-                width: 100%;
-                min-width: 0;
+                width: 100% !important;
+                min-width: 0 !important;
             }
 
             .footer-social {
-                justify-content: center;
+                justify-content: center !important;
             }
 
             .footer-bottom {
-                margin-top: 28px;
-                text-align: center;
-                font-size: 13px;
+                margin-top: 28px !important;
+                text-align: center !important;
+                font-size: 13px !important;
             }
         }
