@@ -3,7 +3,7 @@
             min-height: 1200px;
         }
         .home-about{
-            background-image: url("/images/home-back.jpg");
+            background-image: url("../images/home-back.jpg");
             background-repeat: no-repeat;
             background-position: center;
             background-size: cover;

@@ -46,7 +46,7 @@
             left: 50%;
             transform: translateX(-50%);
             line-height: 400px;
-            background-image: url(/images/logo-horizontal-blue.png);
+            background-image: url(../images/logo-horizontal-blue.png);
             background-repeat: no-repeat;
             background-position: center;
             background-size: contain;
