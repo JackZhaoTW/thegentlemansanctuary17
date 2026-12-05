@@ -1,0 +1,67 @@
+        main{
+            margin-top: 40px;
+            min-height: 1200px;
+        }
+        .home-about{
+            background-image: url("/images/home-back.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            min-height: 500px;
+            width: 100%;
+            padding: 60px 20px;
+        }
+        .home-about-wrap{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(15, 15, 18, 0.8);
+            padding: 40px 32px;
+        }
+        .home-about-wrap h2{
+            color: rgba(219, 219, 219);
+            font-size: 40px;
+            margin-bottom: 20px;
+            letter-spacing: 5px;
+        }
+        .home-about-wrap p{
+            color: rgba(219, 219, 219);
+            font-size: 20px;
+            margin-bottom: 12px;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+        /* ================= 手機響應式 & iPhone (!important) ================= */
+    @media (max-width: 768px) {
+        main {
+            margin-top: 16px !important;
+            min-height: auto !important;
+            width: 100% !important;
+        }
+
+        .home-about {
+            min-height: 360px !important;
+            padding: 32px 12px !important;
+            background-attachment: scroll !important;
+        }
+
+        .home-about-wrap {
+            padding: 24px 16px !important;
+            width: 100% !important;
+        }
+
+        .home-about-wrap h2 {
+            font-size: 26px !important;
+            letter-spacing: 3px !important;
+            margin-bottom: 14px !important;
+            text-align: center !important;
+        }
+
+        .home-about-wrap p {
+            font-size: 15px !important;
+            letter-spacing: 1px !important;
+            line-height: 1.7 !important;
+            margin-bottom: 10px !important;
+        }
+    }

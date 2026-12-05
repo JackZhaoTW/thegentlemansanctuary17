@@ -1,0 +1,526 @@
+        /* 全域重設與背景設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', 'Sawarabi Mincho', 'Noto Serif TC', serif;
+            background-color: #dbdbdb;
+            color: #e5e5e5;
+            min-height: 100vh;
+        }
+
+         /* 頂部 LINE 優惠公告列 */
+        .top-promo-bar {
+            top: 0;
+            height: 40px;
+            line-height: 40px;
+            width: 100%;
+            background-color: #4a5f74;
+            color: #d4af37;
+            text-align: center;
+            text-decoration: none;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: background-color 0.3s ease, font-size 0.3s ease;
+            position: fixed;
+            z-index: 1000;
+        }
+        .top-promo-bar:hover {
+            font-size: 16px;
+            background-color: #5d7791; /* 滑鼠移過去時稍微變亮 */
+        }
+
+         /* 頂部 Header 區塊 */
+        .top-header-wrap {
+            position: relative;
+            min-height: 400px;
+            font-family: 'Cormorant Garamond', 'Sawarabi Mincho', 'Noto Sans TC', serif;
+            width: 100%;
+            padding: 40px 0 0;
+        }
+        .top-header-wrap header h1 {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            line-height: 400px;
+            background-image: url(/images/logo-horizontal-blue.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            height: 400px;
+            width: 100%;
+            }
+        .top-header-wrap header h1 .logo-link{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            width: 23%;
+            height: 200px;
+            text-indent: -9999px;
+            overflow: hidden;
+        }
+        
+        .top-header-wrap header nav{
+            position: absolute;
+            right: 3vw;
+        }
+        .top-header-wrap header nav ul li{
+            display: inline-block;
+            color: rgba(74, 95, 116);
+            text-decoration: none;
+            margin-right: 2vw;
+            letter-spacing: 0.3rem;
+            font-size: 1.5rem;
+            padding-top: 30px;
+            padding-bottom: 5px;
+            border-bottom:2px solid transparent;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .top-header-wrap header nav ul li a{
+            text-decoration: none;
+            color: rgba(74, 95, 116);
+        }
+        .top-header-wrap header nav ul li:hover{
+            font-weight: bold;
+            border-bottom-color: #d4af37;
+            transform: translateY(-5px);
+        }
+        .top-header-wrap header p{
+            color: rgba(74, 95, 116);
+            position: absolute;
+            right: 5vw;
+            bottom: 0px;
+            font-size: 1.2rem;
+            letter-spacing: 0.1rem;
+        }
+        /* 年齡驗證 Pop-up 樣式 */
+        .age-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(10, 10, 10, 0.95); /* 極深沉的半透明背景 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999; /* 確保蓋在最上層，誰都別想偷看 */
+            transition: opacity 0.4s ease;
+        }
+        .age-modal-box {
+            background-color: rgb(20, 38, 57);
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 450px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+            font-family: 'Noto Serif TC', serif;
+        }
+
+        .age-modal-box h2 {
+            color: #d4af37; /* 經典香檳金 */
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .age-warning-title {
+            color: #efe9d7;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .age-desc {
+            color: #a3abb4;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .age-btn-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .age-btn {
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .age-btn.accept {
+            background-color: rgba(212, 175, 55);
+            color: rgba(17, 17, 17);
+            font-weight: bold;
+        }
+
+        .age-btn.accept:hover {
+            background-color: rgba(229, 193, 88);
+            transform: translateY(-2px);
+        }
+
+        .age-btn.decline {
+            background-color: transparent;
+            color: rgba(136, 136, 136);
+            border: 1px solid rgba(68, 68, 68);
+        }
+
+        .age-btn.decline:hover {
+            background-color: rgba(34, 34, 34);
+            color: rgba(255, 255, 255);
+        }
+        /* 右側懸浮詢價按鈕樣式 */
+        .float-inquiry-btn {
+            position: fixed;
+            right: 30px;
+            bottom: 120px;
+            background-color: rgba(163, 171, 180);
+            color: rgba(20, 38, 57);
+            padding: 12px 20px;
+            border-radius: 50px;
+            /* 🔥 關鍵：讓裡面所有東西（圖示 + 文字）強制左右排列並垂直置中 */
+            display: inline-flex;
+            align-items: center;/* 垂直置中 */
+            justify-content: center; /* 水平置中 */
+            gap: 10px; /* 圖示跟文字之間的間距 */
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+            z-index: 999;
+            transition: all 0.3s ease;
+            line-height: 1;
+        }
+
+        .float-inquiry-btn:hover {
+            color: black;
+            transform: translateY(-4px);
+            background-color: rgba(229, 193, 88);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+        }
+
+        .inquiry-icon {
+            width: 22px;   /* 限制圖示寬度與字高相符 */
+            height: 22px;  /* 限制圖示高度 */
+            object-fit: contain; /* 確保圖片不變形 */
+            display: block;
+            flex-shrink: 0; /* 防止圖示被壓縮 */
+        }
+
+        .inquiry-text {
+            letter-spacing: 1px;
+            line-height: 1;
+            display: inline-block;
+        }
+
+       
+         /* 網頁底部 Footer */
+        .site-footer {
+            background-color: rgba(74, 95, 116);
+            color: rgba(163, 171, 180);
+            padding: 50px 0px 80px 0px;
+            margin-top: 80px;
+            border-top: 1px solid rgba(58, 54, 46);
+            width: 100%;
+        }
+
+        .footer-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        /* 三個欄位的基礎設定 */
+        .footer-col {
+            flex: 1;
+            min-width: 240px; /* 螢幕變窄時自動換行，不會擠成一團 */
+        }
+
+        /* 讓 About Us 稍微寬一點，文字比較好閱讀 */
+        .footer-about {
+            flex: 1.4;
+        }
+
+        /* 右側社群欄位在電腦版靠右對齊 */
+        .footer-social-wrap {
+            flex: 0.7;  
+        }
+
+        .footer-title {
+            color: rgba(20, 38, 57);
+            font-size: 30px;
+            font-weight: bold;
+            margin: 0 0 15px 0;
+            letter-spacing: 1px;
+        }
+
+        .footer-about p {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 15px;
+            line-height: 1.8;
+            color: rgba(163, 171, 180);
+            margin: 0;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-info p {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 15px;
+            line-height: 1.8;
+            color: rgba(163, 171, 180);
+            margin: 0;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-details {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 15px;
+            line-height: 1.9;
+            color: rgba(163, 171, 180);
+        }
+        /* 社群圓形圖示按鈕 */
+        .footer-social {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .social-circle {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-color: rgba(20, 38, 57);
+            color: rgba(219, 219, 219);
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            transition: background-color 0.5s ease, transform 0.5s ease;
+        }
+
+        .social-circle:hover {
+            background-color: rgba(212, 175, 55);
+            color: rgba(20, 20, 19);
+            transform: translateY(-3px);
+        }
+
+        /* 底部版權列 */
+        .footer-bottom {
+            font-family: "Montserrat", "Noto Serif TC", serif;
+            min-width: 240px;
+            margin: 40px auto 30px auto;
+            padding-top: 20px;
+            border-top: 1px solid rgba(20, 38, 57);
+            text-align: center;
+            font-size: 14px;
+            color: rgba(163, 171, 180, 0.5);
+            letter-spacing: 0.5px;
+        }
+         /* 底部固定警語樣式 */
+        .fixed-footer-warning {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(18, 18, 20, 0.85); /* 極深色半透明底色 */
+            color: rgb(239, 233, 215);
+            text-align: center;
+            padding: 10px 0;
+            font-size: 3vw;
+            font-weight: 500;
+            letter-spacing: 2vw;
+            border-top: 1px solid #2a2a30;
+            z-index: 888; /* 確保在一般內容之上，但不會蓋過右下角的 LINE 懸浮按鈕 (z-index: 999) */
+        }
+
+
+
+    /* ================= 手機響應式 & iPhone (!important) ================= */
+    @media (max-width: 768px) {
+        body {
+            width: 100% !important;
+            max-width: 100vw !important;
+            overflow-x: hidden !important;
+            min-height: 100dvh !important;
+        }
+
+        .top-promo-bar {
+            font-size: 12px !important;
+            letter-spacing: 0.5px !important;
+            padding: 0 8px !important;
+            white-space: nowrap !important;
+            overflow: hidden !important;
+            text-overflow: ellipsis !important;
+        }
+
+        .top-promo-bar:hover {
+            font-size: 12px !important;
+        }
+
+        .top-header-wrap {
+            min-height: auto !important;
+            padding: 56px 16px 24px !important;
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+        }
+
+        .top-header-wrap header {
+            width: 100% !important;
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            gap: 12px !important;
+        }
+
+        .top-header-wrap header h1 {
+            position: relative !important;
+            left: auto !important;
+            transform: none !important;
+            width: 100% !important;
+            max-width: 320px !important;
+            height: 140px !important;
+            line-height: 140px !important;
+            background-size: contain !important;
+            background-position: center !important;
+        }
+
+        .top-header-wrap header h1 .logo-link {
+            width: 85% !important;
+            height: 120px !important;
+            top: 50% !important;
+            left: 50% !important;
+            transform: translate(-50%, -50%) !important;
+        }
+
+        .top-header-wrap header nav {
+            position: static !important;
+            right: auto !important;
+            width: 100% !important;
+            margin-top: 8px !important;
+        }
+
+        .top-header-wrap header nav ul {
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            flex-wrap: wrap !important;
+            gap: 12px !important;
+            list-style: none !important;
+        }
+
+        .top-header-wrap header nav ul li {
+            display: inline-block !important;
+            margin-right: 0 !important;
+            padding-top: 6px !important;
+            padding-bottom: 4px !important;
+            font-size: 1rem !important;
+            letter-spacing: 0.15rem !important;
+        }
+
+        .top-header-wrap header nav ul li:hover {
+            transform: none !important;
+        }
+
+        .top-header-wrap header p {
+            position: static !important;
+            right: auto !important;
+            bottom: auto !important;
+            margin-top: 8px !important;
+            font-size: 0.9rem !important;
+            text-align: center !important;
+        }
+
+        .age-modal-overlay {
+            width: 100% !important;
+            height: 100dvh !important;
+            padding: 16px !important;
+        }
+
+        .age-modal-box {
+            padding: 28px 20px !important;
+            width: 100% !important;
+            max-width: 380px !important;
+        }
+
+        .age-btn-group {
+            flex-direction: column !important;
+            gap: 10px !important;
+        }
+
+        .age-btn {
+            width: 100% !important;
+        }
+
+        .float-inquiry-btn {
+            right: 14px !important;
+            bottom: calc(10dvh + 12px) !important;
+            padding: 10px 14px !important;
+            font-size: 0.85rem !important;
+            gap: 6px !important;
+        }
+
+        .inquiry-icon {
+            width: 18px !important;
+            height: 18px !important;
+        }
+
+        .site-footer {
+            margin-top: 48px !important;
+            padding: 36px 20px calc(10dvh + 24px) 20px !important;
+        }
+
+        .footer-container {
+            flex-direction: column !important;
+            gap: 28px !important;
+            align-items: stretch !important;
+        }
+
+        .footer-col,
+        .footer-about,
+        .footer-social-wrap {
+            flex: none !important;
+            width: 100% !important;
+            min-width: 0 !important;
+        }
+
+        .footer-title {
+            font-size: 22px !important;
+        }
+
+        .footer-bottom {
+            margin: 28px auto 0 auto !important;
+            padding-top: 16px !important;
+            font-size: 12px !important;
+            min-width: 0 !important;
+        }
+
+        .fixed-footer-warning {
+            height: 10dvh !important;
+            min-height: 44px !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            padding: 6px 10px !important;
+            font-size: 13px !important;
+            letter-spacing: 0.12em !important;
+            line-height: 1.3 !important;
+            padding-bottom: calc(6px + env(safe-area-inset-bottom, 0px)) !important;
+        }
+    }

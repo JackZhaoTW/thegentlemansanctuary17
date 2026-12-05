@@ -1,0 +1,272 @@
+        main{
+            margin-top: 40px;
+            min-height: 1200px;
+        }
+
+         /* 分類頁籤列 */
+        .tabs-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin: 30px auto 20px;
+            padding: 0 20px;
+            max-width: 1440px;
+        }
+        .tab-btn {
+            background: rgba(163, 171, 180);
+            color: rgba(20, 38, 57);
+            border: 1px solid rgba(163, 171, 180);
+            padding: 10px 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Montserrat', 'Zen Old Mincho', serif;
+            font-size: 1.1rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            transition: all 0.2s ease;
+        }
+        .tab-btn:hover {
+            color:  rgb(20, 38, 57);
+            border-color: #d4af37;
+            font-weight: bold;
+            transform: translateY(-3px);
+        }
+
+        /* 被選中時的高亮狀態 */
+        .tab-btn.active {
+            background: rgba(74, 95, 116);
+            color: rgba(20, 38, 57);
+            font-weight: bold;
+            border-color: #d4af37;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.15);
+        }
+        .container {
+            max-width: 1440px;
+            min-height: 1260px;
+            margin: 20px auto 0;
+            padding: 0px 20px;
+        }
+        .product-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            /* 🔥 關鍵秘訣：限制整個網格區塊的最大寬度，並讓它置中！ */
+            max-width: 1320px; /* 剛好可以完美容納 4 個卡片 + 間距 (300px * 4 + 30px * 3) */
+            margin: 0 auto;    /* 讓整個 grid 永遠置中對齊 */
+        }
+
+        /* 單一酒款卡片 */
+        .card {
+            background: rgba(163, 171, 180);
+            width: 360px;
+            height: 600px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(219, 219, 219);
+            transition: transform 0.5s ease, box-shadow 0.5s ease, opacity 0.5s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(212, 175, 55, 0.1);
+            border-color: rgba(42, 42, 48);
+        }
+        
+        /* 隱藏不符合篩選條件的卡片 */
+        .card.hide {
+            opacity: 0;
+            transform: scale(0.8);
+            pointer-events: none; /* 讓隱藏的卡片無法被點擊 */
+            position: absolute;   /* 讓它脫離網格排版，才不會佔位子變黑格子！ */
+            visibility: hidden;
+        }
+
+        .card-img-wrap {
+            width: 270px;
+            height: 360px;
+            background-color: rgba(163, 171, 180);
+            display: flex;
+            position: relative;
+            top: 0px;    
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 8px 8px 0 8px;
+            
+        }
+        .card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+            object-fit: fill;
+            transition: transform 0.5s ease;
+        }
+        .card:hover .card-img-wrap img {
+            transform: scale(1.08);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+        .card-tag {
+            font-family: 'Cormorant Garamond', 'Sawarabi Mincho', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: rgba(20, 38, 57);
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            margin-bottom: 15px;
+        }
+        .card-title {
+            font-family: 'Montserrat', 'Sawarabi Mincho', serif;
+            font-size: 1.3rem;
+            color: rgba(20, 38, 57);
+            margin-bottom: 10px;
+            letter-spacing: 0.8px;
+            font-weight: 500;
+        }
+        .card-desc {
+            font-family: 'Montserrat', 'Sawarabi Mincho', serif;
+            font-size: 1.5rem;
+            color: rgba(163, 171, 180);
+            letter-spacing: 1px;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+
+        /* ================= 大圖 Lightbox 樣式 ================= */
+        .lightbox-overlay {
+            display: none; /* 預設隱藏 */
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(30, 30, 35, 0.8);
+            z-index: 100000; /* 最高層級，蓋過所有內容 */
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .lightbox-content {
+            max-width: 90vw;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+            transition: transform 0.3s ease;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: rgba(212, 175, 55);
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            user-select: none;
+            z-index: 100001;
+        }
+
+        .lightbox-close:hover {
+            color: rgba(255, 255, 255);
+        }
+
+        /* 讓產品卡片內的圖片游標變成放大鏡 */
+        .card-img-wrap img, .card {
+            cursor: zoom-in;
+        }
+
+        /* ================= 手機響應式 & iPhone (!important) ================= */
+    @media (max-width: 768px) {
+        main {
+            margin-top: 16px !important;
+            min-height: auto !important;
+            width: 100% !important;
+        }
+
+        .tabs-container {
+            gap: 8px !important;
+            margin: 16px auto !important;
+            padding: 0 12px !important;
+        }
+
+        .tab-btn {
+            font-size: 0.9rem !important;
+            padding: 8px 12px !important;
+            letter-spacing: 0.5px !important;
+        }
+
+        .tab-btn:hover {
+            transform: none !important;
+        }
+
+        .container {
+            min-height: auto !important;
+            margin: 12px auto 0 !important;
+            padding: 0 12px !important;
+            width: 100% !important;
+        }
+
+        .product-grid {
+            gap: 18px !important;
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        .card {
+            width: 100% !important;
+            max-width: 360px !important;
+            height: auto !important;
+            min-height: 460px !important;
+        }
+
+        .card:hover {
+            transform: none !important;
+        }
+
+        .card-img-wrap {
+            width: 100% !important;
+            max-width: 240px !important;
+            height: 300px !important;
+            left: auto !important;
+            transform: none !important;
+            margin: 0 auto !important;
+            padding: 12px 8px 0 8px !important;
+        }
+
+        .card-content {
+            padding: 16px !important;
+        }
+
+        .card-tag {
+            font-size: 1rem !important;
+            margin-bottom: 8px !important;
+        }
+
+        .card-title {
+            font-size: 1.15rem !important;
+            margin-bottom: 8px !important;
+        }
+
+        .card-desc {
+            font-size: 1rem !important;
+            margin-top: 10px !important;
+            line-height: 1.5 !important;
+        }
+
+        .lightbox-overlay {
+            width: 100% !important;
+            height: 100dvh !important;
+            padding: 16px !important;
+        }
+
+        .lightbox-close {
+            top: calc(14px + env(safe-area-inset-top, 0px)) !important;
+            right: 18px !important;
+            font-size: 34px !important;
+        }
+    }
