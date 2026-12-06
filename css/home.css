@@ -21,13 +21,15 @@
         }
         .home-about-wrap h2 {
             color: rgba(219, 219, 219);
-            font-size: 40px;
+            font-size: 2rem;
             margin-bottom: 20px;
             letter-spacing: 5px;
         }
         .home-about-wrap p {
             color: rgba(219, 219, 219);
+            font-family: 'Noto Sans TC';
             font-size: 20px;
+            padding: 10px 0;
             margin-bottom: 12px;
             text-align: center;
             letter-spacing: 2px;

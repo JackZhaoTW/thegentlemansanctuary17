@@ -1,0 +1,233 @@
+main {
+    margin-top: 40px;
+    min-height: 1200px;
+}
+
+.biz-wrap {
+    max-width: 760px;
+    margin: 20px auto 0;
+    padding: 0 20px;
+}
+
+.biz-head {
+    text-align: center;
+    margin-bottom: 28px;
+}
+.biz-head h2 {
+    color: rgba(20, 38, 57);
+    font-size: 2rem;
+    letter-spacing: 5px;
+    margin-bottom: 14px;
+}
+.biz-head p {
+    color: rgba(74, 95, 116);
+    font-size: 1rem;
+    font-family: 'Noto Serif TC', serif;
+    line-height: 1.9;
+    letter-spacing: 1px;
+}
+
+.biz-form {
+    background: rgba(163, 171, 180);
+    border: 1px solid rgba(219, 219, 219);
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 8px 24px rgba(20, 38, 57, 0.08);
+}
+
+.biz-field {
+    margin-bottom: 20px;
+}
+.biz-field label,
+.biz-field .biz-label {
+    display: block;
+    color: rgba(20, 38, 57);
+    font-family: 'Noto Serif TC', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+.biz-field .biz-opt {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: rgba(74, 95, 116);
+}
+
+.biz-row {
+    display: flex;
+    gap: 20px;
+}
+.biz-row .biz-field {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 字級 16px 以上，iPhone Safari 點擊欄位時才不會自動放大畫面 */
+.biz-form input[type="text"],
+.biz-form input[type="email"],
+.biz-form input[type="tel"],
+.biz-form select,
+.biz-form textarea {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    background: rgba(239, 233, 215, 0.95);
+    color: rgba(20, 38, 57);
+    border: 1px solid rgba(74, 95, 116);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-family: 'Noto Serif TC', serif;
+    font-size: 16px;
+    line-height: 1.5;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.biz-form textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+.biz-form select {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' fill='none' stroke='%23142639' stroke-width='2'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 38px;
+}
+.biz-form input:focus,
+.biz-form select:focus,
+.biz-form textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25);
+}
+
+/* 防垃圾訊息的隱藏欄位，真人看不到 */
+.biz-hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.biz-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+.biz-consent input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    margin-top: 3px;
+    accent-color: rgba(20, 38, 57);
+}
+.biz-consent label {
+    color: rgba(20, 38, 57);
+    font-family: 'Noto Serif TC', serif;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.biz-submit {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    background: rgba(20, 38, 57);
+    color: rgb(239, 233, 215);
+    border: 1px solid rgba(20, 38, 57);
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-family: 'Noto Serif TC', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+.biz-submit:hover {
+    background: rgba(212, 175, 55);
+    color: rgba(20, 38, 57);
+    border-color: rgba(212, 175, 55);
+    -webkit-transform: translateY(-2px);
+    transform: translateY(-2px);
+}
+.biz-submit:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.biz-note {
+    margin-top: 14px;
+    text-align: center;
+    color: rgba(20, 38, 57);
+    font-family: 'Noto Serif TC', serif;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+/* 送出成功頁 */
+.biz-success {
+    text-align: center;
+    padding: 48px 24px;
+}
+.biz-success h2 {
+    color: rgba(20, 38, 57);
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 16px;
+}
+.biz-success p {
+    color: rgba(74, 95, 116);
+    font-family: 'Noto Serif TC', serif;
+    line-height: 1.9;
+    letter-spacing: 1px;
+    margin-bottom: 28px;
+}
+.biz-back {
+    display: inline-block;
+    background: rgba(20, 38, 57);
+    color: rgb(239, 233, 215);
+    text-decoration: none;
+    border-radius: 30px;
+    padding: 12px 32px;
+    font-family: 'Noto Serif TC', serif;
+    letter-spacing: 3px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.biz-back:hover {
+    background: rgba(212, 175, 55);
+    color: rgba(20, 20, 19);
+}
+
+/* ================= 手機響應式 & iPhone (!important) ================= */
+@media (max-width: 768px) {
+    main {
+        margin-top: 16px !important;
+        min-height: auto !important;
+        width: 100% !important;
+    }
+    .biz-wrap {
+        padding: 0 12px !important;
+    }
+    .biz-head h2 {
+        font-size: 1.5rem !important;
+        letter-spacing: 3px !important;
+    }
+    .biz-head p {
+        font-size: 0.95rem !important;
+        line-height: 1.8 !important;
+    }
+    .biz-form {
+        padding: 22px 16px !important;
+    }
+    .biz-row {
+        flex-direction: column !important;
+        gap: 0 !important;
+    }
+}
