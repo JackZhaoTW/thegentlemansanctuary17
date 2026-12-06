@@ -41,6 +41,9 @@
             width: 100%;
             padding: 40px 0 0;
         }
+        .menu-btn{
+            display: none;
+        }
         .top-header-wrap header h1 {
             position: absolute;
             left: 50%;
@@ -64,11 +67,11 @@
             overflow: hidden;
         }
         
-        .top-header-wrap header nav{
+        .top-header-wrap header .nav-menu{
             position: absolute;
             right: 3vw;
         }
-        .top-header-wrap header nav ul li{
+        .top-header-wrap header .nav-menu ul li{
             display: inline-block;
             color: rgba(74, 95, 116);
             text-decoration: none;
@@ -80,11 +83,11 @@
             border-bottom:2px solid transparent;
             transition: color 0.3s ease, transform 0.3s ease;
         }
-        .top-header-wrap header nav ul li a{
+        .top-header-wrap header .nav-menu ul li a{
             text-decoration: none;
             color: rgba(74, 95, 116);
         }
-        .top-header-wrap header nav ul li:hover{
+        .top-header-wrap header .nav-menu ul li:hover{
             font-weight: bold;
             border-bottom-color: #d4af37;
             transform: translateY(-5px);
@@ -381,6 +384,17 @@
             align-items: center !important;
         }
 
+        .menu-btn{
+            display: block !important;
+            background-color: transparent !important;
+            border: none !important;
+            color: rgba(20, 38, 57) !important;
+            font-size: 24px !important;
+            position: absolute !important;
+            top: 45px !important;
+            left: 15px !important;
+        }
+       
         .top-header-wrap header {
             width: 100% !important;
             display: flex !important;
@@ -402,39 +416,46 @@
         }
 
         .top-header-wrap header h1 .logo-link {
-            width: 85% !important;
+            width: 70% !important;
             height: 120px !important;
             top: 50% !important;
             left: 50% !important;
             transform: translate(-50%, -50%) !important;
         }
 
-        .top-header-wrap header nav {
-            position: static !important;
-            right: auto !important;
-            width: 100% !important;
-            margin-top: 8px !important;
+        .top-header-wrap header .nav-menu{
+            position: absolute !important;
+            top: 80px !important;
+            left: 10px !important;
+            width: 80px !important;
         }
 
-        .top-header-wrap header nav ul {
+        .top-header-wrap header .nav-menu ul {
             display: flex !important;
-            justify-content: center !important;
-            align-items: center !important;
-            flex-wrap: wrap !important;
-            gap: 12px !important;
-            list-style: none !important;
+            flex-direction: column !important;
+            opacity: 0 !important;
+            transform: translateY(-20px) !important;
+            pointer-events: none !important;
+            visibility: hidden !important;
+            transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s ease !important;
         }
-
-        .top-header-wrap header nav ul li {
-            display: inline-block !important;
-            margin-right: 0 !important;
-            padding-top: 6px !important;
-            padding-bottom: 4px !important;
+        .top-header-wrap header .nav-menu ul.is-open{
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+            pointer-events: auto !important;
+            visibility: visible !important;
+        }
+         .top-header-wrap header .nav-menu ul li{
+            margin: 10px 0 0 5px !important;
+            letter-spacing: 2px !important;
             font-size: 1rem !important;
-            letter-spacing: 0.15rem !important;
+            padding: 0 !important;
+            transition: none !important;
+            width: 80px !important;
+            text-align: center !important;
         }
 
-        .top-header-wrap header nav ul li:hover {
+        .top-header-wrap header .nav-menu ul li:hover {
             transform: none !important;
         }
 
@@ -446,6 +467,7 @@
             font-size: 0.9rem !important;
             text-align: center !important;
         }
+        
 
         .age-modal-overlay {
             width: 100% !important;
@@ -470,15 +492,16 @@
 
         .float-inquiry-btn {
             right: 14px !important;
-            bottom: calc(10dvh + 12px) !important;
-            padding: 10px 14px !important;
+            bottom: calc(6dvh + 8px) !important;
+            padding: 8px 12px !important;
             font-size: 0.85rem !important;
             gap: 6px !important;
+            border: 1px solid rgba(239, 233, 215) !important;
         }
 
         .inquiry-icon {
-            width: 18px !important;
-            height: 18px !important;
+            width: 16px !important;
+            height: 16px !important;
         }
 
         .site-footer {
@@ -512,13 +535,13 @@
         }
 
         .fixed-footer-warning {
-            height: 10dvh !important;
+            height: 6dvh !important;
             min-height: 44px !important;
             display: flex !important;
             align-items: center !important;
             justify-content: center !important;
             padding: 6px 10px !important;
-            font-size: 13px !important;
+            font-size: 5vw !important;
             letter-spacing: 0.12em !important;
             line-height: 1.3 !important;
             padding-bottom: calc(6px + env(safe-area-inset-bottom, 0px)) !important;

@@ -72,3 +72,11 @@
                 }
             });
         });
+
+        const menuBtn = document.getElementById('menuBtn');
+        const navList = document.querySelector('.top-header-wrap header .nav-menu ul');
+
+        menuBtn.addEventListener('click', () => {
+            const isOpen = navList.classList.toggle('is-open');
+            menuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
