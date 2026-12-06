@@ -1,82 +1,98 @@
-        // ================= 年齡驗證邏輯 =================
-        document.addEventListener("DOMContentLoaded", function () {
-            const ageModal = document.getElementById("age-modal");
-            const btnAccept = document.getElementById("btn-accept");
-            const btnDecline = document.getElementById("btn-decline");
+// ================= 分類篩選（供 wine.html 的 onclick 呼叫，必須放在全域） =================
+function filterCategory(category, btnElement) {
+    // 1. 頁籤按鈕高亮
+    var buttons = document.querySelectorAll('.tab-btn');
+    buttons.forEach(function (btn) { btn.classList.remove('active'); });
+    if (btnElement) btnElement.classList.add('active');
 
-            // 檢查瀏覽器紀錄：如果之前已經驗證過了，直接把 Pop-up 藏起來
-            if (localStorage.getItem("ageVerified") === "true") {
-                ageModal.style.display = "none";
-            }
+    // 2. 卡片顯示與隱藏
+    var cards = document.querySelectorAll('.card');
+    cards.forEach(function (card) {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.classList.remove('hide');
+        } else {
+            card.classList.add('hide');
+        }
+    });
+}
 
-            // 點擊「我已滿 18 歲」
-            btnAccept.addEventListener("click", function () {
-                localStorage.setItem("ageVerified", "true"); // 記錄狀態
-                
-                // 淡出動畫效果
-                ageModal.style.opacity = "0";
-                setTimeout(() => {
-                    ageModal.style.display = "none";
-                }, 400);
-            });
+document.addEventListener("DOMContentLoaded", function () {
 
-            // 點擊「未滿 18 歲」直接拒絕存取
-            btnDecline.addEventListener("click", function () {
-                alert("非常抱歉，依據相關法規，未滿 18 歲請勿瀏覽本網站。");
-                // 可以直接將畫面導向其他安全網址，或留在原地鎖死
-                window.location.href = "https://www.google.com"; 
-            });
-        });
+    // ================= 年齡驗證 =================
+    var ageModal = document.getElementById("age-modal");
+    var btnAccept = document.getElementById("btn-accept");
+    var btnDecline = document.getElementById("btn-decline");
 
-            function filterCategory(category, btnElement) {
-            // 1. 處理頁籤按鈕的高亮狀態 (active)
-            const buttons = document.querySelectorAll('.tab-btn');
-            buttons.forEach(btn => btn.classList.remove('active'));
-            btnElement.classList.add('active');
+    if (ageModal && btnAccept && btnDecline) {
+        var verified = false;
+        try {
+            // Safari 無痕模式或封鎖網站資料時，localStorage 可能丟出例外
+            verified = localStorage.getItem("ageVerified") === "true";
+        } catch (e) {}
 
-            // 2. 處理卡片的顯示與隱藏
-            const cards = document.querySelectorAll('.card');
-            cards.forEach(card => {
-                if (category === 'all' || card.getAttribute('data-category') === category) {
-                    card.classList.remove('hide'); // 顯示
-                } else {
-                    card.classList.add('hide');   // 隱藏
-                }
-            });
+        if (verified) {
+            ageModal.style.display = "none";
+        } else {
+            // 彈窗顯示期間，鎖住背景捲動
+            document.body.classList.add("no-scroll");
         }
 
-        document.addEventListener("DOMContentLoaded", function () {
-            const lightbox = document.getElementById("image-lightbox");
-            const lightboxImg = document.getElementById("lightbox-img");
-            const closeBtn = document.querySelector(".lightbox-close");
+        btnAccept.addEventListener("click", function () {
+            try { localStorage.setItem("ageVerified", "true"); } catch (e) {}
 
-            // 抓取產品網格內的所有圖片（請確認你的卡片圖片 class 或 tag）
-            const productImages = document.querySelectorAll(".product-grid img");
+            ageModal.style.opacity = "0";
+            ageModal.style.pointerEvents = "none";
+            document.body.classList.remove("no-scroll");
+            setTimeout(function () {
+                ageModal.style.display = "none";
+            }, 400);
+        });
 
-            productImages.forEach(img => {
-                img.addEventListener("click", function () {
-                    lightbox.style.display = "flex";
-                    lightboxImg.src = this.src;
-                });
-            });
+        btnDecline.addEventListener("click", function () {
+            alert("非常抱歉，依據相關法規，未滿 18 歲請勿瀏覽本網站。");
+            window.location.href = "https://www.google.com";
+        });
+    }
 
-            // 點擊關閉按鈕
-            closeBtn.addEventListener("click", function () {
-                lightbox.style.display = "none";
-            });
+    // ================= 大圖 Lightbox（僅 wine.html 有） =================
+    var lightbox = document.getElementById("image-lightbox");
+    var lightboxImg = document.getElementById("lightbox-img");
+    var closeBtn = document.querySelector(".lightbox-close");
 
-            // 點擊背景區域也能關閉
-            lightbox.addEventListener("click", function (e) {
-                if (e.target !== lightboxImg) {
-                    lightbox.style.display = "none";
-                }
+    if (lightbox && lightboxImg && closeBtn) {
+        var closeLightbox = function () {
+            lightbox.style.display = "none";
+            lightboxImg.removeAttribute("src");
+        };
+
+        document.querySelectorAll(".product-grid img").forEach(function (img) {
+            img.addEventListener("click", function () {
+                // 沒有圖片來源的卡片不開啟預覽
+                if (!this.getAttribute("src")) return;
+                lightboxImg.src = this.currentSrc || this.src;
+                lightbox.style.display = "flex";
             });
         });
 
-        const menuBtn = document.getElementById('menuBtn');
-        const navList = document.querySelector('.top-header-wrap header .nav-menu ul');
+        closeBtn.addEventListener("click", closeLightbox);
 
-        menuBtn.addEventListener('click', () => {
-            const isOpen = navList.classList.toggle('is-open');
-            menuBtn.setAttribute('aria-expanded', String(isOpen));
+        lightbox.addEventListener("click", function (e) {
+            if (e.target !== lightboxImg) closeLightbox();
         });
+
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") closeLightbox();
+        });
+    }
+
+    // ================= 手機版選單 =================
+    var menuBtn = document.getElementById("menuBtn");
+    var navList = document.querySelector(".top-header-wrap header .nav-menu ul");
+
+    if (menuBtn && navList) {
+        menuBtn.addEventListener("click", function () {
+            var isOpen = navList.classList.toggle("is-open");
+            menuBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+    }
+});

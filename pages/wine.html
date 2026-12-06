@@ -2,15 +2,15 @@
 <html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0", viewport-fit=cover>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="歡迎來到The Gentleman's Sanctuary｜紳室">
     <title>The Gentleman's Sanctuary｜紳室</title>
     <link rel="icon" type="image/png" href="../images/logo.png">
     <link rel="Stylesheet" href="../css/base.css">
     <link rel="Stylesheet" href="../css/wine.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Zen+Old+Mincho:wght@400;500;600;700;900&family=Montserrat:wght@400;500&family=Noto+Serif+TC:wght@400;500;700&family=Sawarabi+Mincho:wght@400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Zen+Old+Mincho:wght@400;500;600;700;900&family=Montserrat:wght@400;500&family=Noto+Serif+TC:wght@400;500;700&family=Sawarabi+Mincho:wght@400&display=swap" rel="stylesheet">
 
     <!-- Open Graph（LINE、Facebook、IG 等社群預覽主要讀取這組） -->
     <meta property="og:type" content="website">
@@ -18,8 +18,8 @@
     <meta property="og:site_name" content="The Gentleman's Sanctuary｜紳室">
     <meta property="og:title" content="The Gentleman's Sanctuary｜紳室">
     <meta property="og:description" content="歡迎來到The Gentleman's Sanctuary｜紳室">
-    <meta property="og:url" content="https://你的正式網址/目前這頁的路徑.html">
-    <meta property="og:image" content="https://你的正式網址/images/logo-horizontal.png">
+    <meta property="og:url" content="https://thegentlemansanctuary17.netlify.app/pages/wine.html">
+    <meta property="og:image" content="https://thegentlemansanctuary17.netlify.app/images/logo-horizontal.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 </head>
@@ -30,14 +30,14 @@
     </a>
 
     <!--LOGO 與分類標題-->
-    <div Class="top-header-wrap">
-        <button id="menuBtn" class="menu-btn" type="button" aria-label="開啟選單" aria-expanded="false">&#9776</button>
+    <div class="top-header-wrap">
+        <button id="menuBtn" class="menu-btn" type="button" aria-label="開啟選單" aria-expanded="false">&#9776;</button>
         <header>
             <h1><a href="../index.html" class="logo-link">The Gentleman's Sanctuary｜紳室</a></h1>
             <nav id="navMenu" class="nav-menu">
                 <ul>
                     <li><a href="../index.html">關於我們</a></li>
-                    <li><a href="./pages/wine.html">精選酒款</a></li>
+                    <li><a href="./wine.html">精選酒款</a></li>
                     <li><a href="#">商務合作</a></li>
                 </ul>
             </nav>
@@ -50,7 +50,7 @@
     <div class="tabs-container">
         <button class="tab-btn active" onclick="filterCategory('all', this)">All 全部</button>
         <button class="tab-btn" onclick="filterCategory('bundle', this)">Curated Bundles 精選組合</button>
-        <button class="tab-btn" onclick="filterCategory('champagne&Sparkling', this)">Champagne & Sparkling 香檳與氣泡酒</button>
+        <button class="tab-btn" onclick="filterCategory('champagne-Sparkling', this)">Champagne & Sparkling 香檳與氣泡酒</button>
         <button class="tab-btn" onclick="filterCategory('whitewine', this)">White Wine 白葡萄酒</button>
         <button class="tab-btn" onclick="filterCategory('rosewine', this)">Rose Wine 粉紅酒</button>
         <button class="tab-btn" onclick="filterCategory('redwine', this)">Red Wine 紅葡萄酒</button>
@@ -66,7 +66,7 @@
         <div class="product-grid">
 
             <!-- 卡片 1：Red Wine -->
-            <div class="card" data-category="champagne&Sparkling">
+            <div class="card" data-category="champagne-Sparkling">
                 <div class="card-img-wrap">
                     <img src="../images/8.jpg" alt="Cremant d'Alsace">
                 </div>
@@ -77,7 +77,7 @@
                 </div>
             </div>
 
-            <div class="card" data-category="champagne&Sparkling">
+            <div class="card" data-category="champagne-Sparkling">
                 <div class="card-img-wrap">
                     <img src="../images/10.jpg" alt="Spanish Sparkling Wine">
                 </div>
@@ -116,7 +116,7 @@
                     <img src="../images/2.jpg" alt="white wine">
                 </div>
                 <div class="card-content">
-                    <div class="card-tag">RÍAS BAXIAS, FRANCE</div>
+                    <div class="card-tag">RÍAS BAIXAS, FRANCE</div>
                     <h3 class="card-title">2024<br>Fento Wines<br>"Areas de Pedraneira"<br>Albariño</h3>
                     <p class="card-desc">NT $1,500 售罄</p>
                 </div>
@@ -219,8 +219,8 @@
                 </div>
                 <div class="card-content">
                     <div class="card-tag">ENGLAND</div>
-                    <h3 class="card-title">Saicho 200ml</h3>
-                    <p class="card-desc">《茉莉花之舞》<br>《大吉嶺之華》<br>《焙茶之韻》<br>《桂花之戀》<br>NT $350/瓶<br>NT $7,200/箱/ 24 瓶</p>
+                    <h3 class="card-title">Saicho 200ml<br>《茉莉花之舞》<br>《大吉嶺之華》<br>《焙茶之韻》<br>《桂花之戀》</h3>
+                    <p class="card-desc">NT $350/瓶<br>NT $7,200/箱/ 24 瓶</p>
                 </div>
             </div>
             
@@ -230,8 +230,8 @@
                 </div>
                 <div class="card-content">
                     <div class="card-tag">ENGLAND</div>
-                    <h3 class="card-title">Saicho 750ml</h3>
-                    <p class="card-desc">《茉莉花之舞》<br>《大吉嶺之華》<br>《焙茶之韻》<br>《桂花之戀》<br>NT $1,200/瓶<br>NT $6,480/ 6 瓶</p>
+                    <h3 class="card-title">Saicho 750ml<br>《茉莉花之舞》<br>《大吉嶺之華》<br>《焙茶之韻》<br>《桂花之戀》</h3>
+                    <p class="card-desc">NT $1,200/瓶<br>NT $6,480/ 6 瓶</p>
                 </div>
             </div>
 
@@ -262,7 +262,7 @@
 
     <!--右側懸浮詢價按鈕-->
     <a href="https://lin.ee/ZXi6eYP" target="_blank" class="float-inquiry-btn">
-        <img src="/images/LINE.png" alt="Line@" class="inquiry-icon">
+        <img src="../images/LINE.png" alt="Line@" class="inquiry-icon">
         <span class="inquiry-text">諮詢酒款</span>
     </a>
 
@@ -315,6 +315,6 @@
         </div>
     </footer>
 
-    <script src="/js/main.js">
+    <script src="../js/main.js">
     </script>
 </body>

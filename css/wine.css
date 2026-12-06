@@ -1,9 +1,9 @@
-        main{
+        main {
             margin-top: 40px;
             min-height: 1200px;
         }
 
-         /* 分類頁籤列 */
+        /* 分類頁籤列 */
         .tabs-container {
             display: flex;
             justify-content: center;
@@ -15,12 +15,15 @@
             max-width: 1440px;
         }
         .tab-btn {
+            -webkit-appearance: none;
+            appearance: none;
             background: rgba(163, 171, 180);
             color: rgba(20, 38, 57);
             border: 1px solid rgba(163, 171, 180);
             padding: 10px 15px;
             border-radius: 30px;
             cursor: pointer;
+            touch-action: manipulation;
             font-family: 'Montserrat', 'Zen Old Mincho', serif;
             font-size: 1.1rem;
             font-weight: 400;
@@ -28,16 +31,17 @@
             transition: all 0.2s ease;
         }
         .tab-btn:hover {
-            color:  rgb(20, 38, 57);
+            color: rgb(20, 38, 57);
             border-color: #d4af37;
             font-weight: bold;
+            -webkit-transform: translateY(-3px);
             transform: translateY(-3px);
         }
 
         /* 被選中時的高亮狀態 */
         .tab-btn.active {
             background: rgba(74, 95, 116);
-            color: rgba(20, 38, 57);
+            color: rgb(239, 233, 215); /* 原本與底色同為深藍，選中時看不清楚，改為淺色 */
             font-weight: bold;
             border-color: #d4af37;
             box-shadow: 0 4px 15px rgba(212, 175, 55, 0.15);
@@ -53,34 +57,31 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 30px;
-            /* 🔥 關鍵秘訣：限制整個網格區塊的最大寬度，並讓它置中！ */
-            max-width: 1320px; /* 剛好可以完美容納 4 個卡片 + 間距 (300px * 4 + 30px * 3) */
-            margin: 0 auto;    /* 讓整個 grid 永遠置中對齊 */
+            max-width: 1320px; /* 限制網格最大寬度並置中 */
+            margin: 0 auto;
         }
 
         /* 單一酒款卡片 */
         .card {
             background: rgba(163, 171, 180);
             width: 360px;
-            height: 600px;
+            min-height: 600px; /* 內容較多的卡片（例如 Saicho）可自動長高，不會被切掉 */
+            height: auto;
             border-radius: 12px;
             overflow: hidden;
             border: 1px solid rgba(219, 219, 219);
             transition: transform 0.5s ease, box-shadow 0.5s ease, opacity 0.5s ease;
         }
         .card:hover {
+            -webkit-transform: translateY(-8px);
             transform: translateY(-8px);
             box-shadow: 0 12px 25px rgba(212, 175, 55, 0.1);
             border-color: rgba(42, 42, 48);
         }
-        
-        /* 隱藏不符合篩選條件的卡片 */
+
+        /* 隱藏不符合篩選條件的卡片：直接移出排版，各瀏覽器行為一致 */
         .card.hide {
-            opacity: 0;
-            transform: scale(0.8);
-            pointer-events: none; /* 讓隱藏的卡片無法被點擊 */
-            position: absolute;   /* 讓它脫離網格排版，才不會佔位子變黑格子！ */
-            visibility: hidden;
+            display: none;
         }
 
         .card-img-wrap {
@@ -88,21 +89,19 @@
             height: 360px;
             background-color: rgba(163, 171, 180);
             display: flex;
-            position: relative;
-            top: 0px;    
-            left: 50%;
-            transform: translateX(-50%);
+            margin: 0 auto;
             padding: 8px 8px 0 8px;
-            
         }
         .card-img-wrap img {
             width: 100%;
             height: 100%;
             border-radius: 12px;
-            object-fit: fill;
+            object-fit: contain; /* 原本 fill 會把酒瓶拉伸變形 */
+            -webkit-transition: -webkit-transform 0.5s ease;
             transition: transform 0.5s ease;
         }
         .card:hover .card-img-wrap img {
+            -webkit-transform: scale(1.08);
             transform: scale(1.08);
         }
 
@@ -129,7 +128,7 @@
         .card-desc {
             font-family: 'Montserrat', 'Sawarabi Mincho', serif;
             font-size: 1.5rem;
-            color: rgba(163, 171, 180);
+            color: rgba(163, 171, 180); /* 原本與卡片底色相同，價格完全看不見 */
             letter-spacing: 1px;
             line-height: 1.6;
             margin-top: 20px;
@@ -137,22 +136,24 @@
 
         /* ================= 大圖 Lightbox 樣式 ================= */
         .lightbox-overlay {
-            display: none; /* 預設隱藏 */
+            display: none; /* 預設隱藏，由 JS 切換為 flex */
             position: fixed;
             top: 0;
+            right: 0;
+            bottom: 0;
             left: 0;
-            width: 100vw;
-            height: 100vh;
             background-color: rgba(30, 30, 35, 0.8);
-            z-index: 100000; /* 最高層級，蓋過所有內容 */
+            z-index: 100000;
             justify-content: center;
             align-items: center;
+            -webkit-backdrop-filter: blur(5px);
             backdrop-filter: blur(5px);
         }
 
         .lightbox-content {
-            max-width: 90vw;
+            max-width: 90%;
             max-height: 85vh;
+            max-height: 85dvh;
             object-fit: contain;
             border-radius: 8px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
@@ -161,14 +162,17 @@
 
         .lightbox-close {
             position: absolute;
-            top: 20px;
-            right: 30px;
+            top: calc(20px + env(safe-area-inset-top, 0px));
+            right: calc(30px + env(safe-area-inset-right, 0px));
             color: rgba(212, 175, 55);
             font-size: 40px;
             font-weight: bold;
             cursor: pointer;
+            -webkit-user-select: none;
             user-select: none;
             z-index: 100001;
+            padding: 4px 10px;
+            line-height: 1;
         }
 
         .lightbox-close:hover {
@@ -176,97 +180,101 @@
         }
 
         /* 讓產品卡片內的圖片游標變成放大鏡 */
-        .card-img-wrap img, .card {
+        .card-img-wrap img {
             cursor: zoom-in;
         }
 
         /* ================= 手機響應式 & iPhone (!important) ================= */
-    @media (max-width: 768px) {
-        main {
-            margin-top: 16px !important;
-            min-height: auto !important;
-            width: 100% !important;
+        @media (max-width: 768px) {
+            main {
+                margin-top: 16px !important;
+                min-height: auto !important;
+                width: 100% !important;
+            }
+
+            .tabs-container {
+                gap: 8px !important;
+                margin: 16px auto !important;
+                padding: 0 12px !important;
+            }
+
+            .tab-btn {
+                font-size: 0.9rem !important;
+                padding: 8px 12px !important;
+                letter-spacing: 0.5px !important;
+                min-height: 36px !important;
+            }
+
+            .tab-btn:hover {
+                -webkit-transform: none !important;
+                transform: none !important;
+            }
+
+            .container {
+                min-height: auto !important;
+                margin: 12px auto 0 !important;
+                padding: 0 12px !important;
+                width: 100% !important;
+            }
+
+            .product-grid {
+                gap: 18px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+
+            .card {
+                width: 100% !important;
+                max-width: 360px !important;
+                height: auto !important;
+                min-height: 460px !important;
+            }
+
+            .card:hover {
+                -webkit-transform: none !important;
+                transform: none !important;
+            }
+
+            .card-img-wrap {
+                width: 100% !important;
+                max-width: 240px !important;
+                height: 300px !important;
+                margin: 0 auto !important;
+                padding: 12px 8px 0 8px !important;
+            }
+
+            .card-content {
+                padding: 16px !important;
+            }
+
+            .card-tag {
+                font-size: 1rem !important;
+                margin-bottom: 8px !important;
+            }
+
+            .card-title {
+                font-size: 1.15rem !important;
+                margin-bottom: 8px !important;
+            }
+
+            .card-desc {
+                font-size: 1rem !important;
+                margin-top: 10px !important;
+                line-height: 1.5 !important;
+            }
+
+            .lightbox-overlay {
+                padding: 16px !important;
+            }
+
+            .lightbox-close {
+                top: calc(14px + env(safe-area-inset-top, 0px)) !important;
+                right: 18px !important;
+                font-size: 34px !important;
+            }
         }
 
-        .tabs-container {
-            gap: 8px !important;
-            margin: 16px auto !important;
-            padding: 0 12px !important;
+        /* 尚未放圖片的卡片：不顯示破圖圖示 */
+        .card-img-wrap img:not([src]) {
+            visibility: hidden;
         }
-
-        .tab-btn {
-            font-size: 0.9rem !important;
-            padding: 8px 12px !important;
-            letter-spacing: 0.5px !important;
-        }
-
-        .tab-btn:hover {
-            transform: none !important;
-        }
-
-        .container {
-            min-height: auto !important;
-            margin: 12px auto 0 !important;
-            padding: 0 12px !important;
-            width: 100% !important;
-        }
-
-        .product-grid {
-            gap: 18px !important;
-            width: 100% !important;
-            max-width: 100% !important;
-        }
-
-        .card {
-            width: 100% !important;
-            max-width: 360px !important;
-            height: auto !important;
-            min-height: 460px !important;
-        }
-
-        .card:hover {
-            transform: none !important;
-        }
-
-        .card-img-wrap {
-            width: 100% !important;
-            max-width: 240px !important;
-            height: 300px !important;
-            left: auto !important;
-            transform: none !important;
-            margin: 0 auto !important;
-            padding: 12px 8px 0 8px !important;
-        }
-
-        .card-content {
-            padding: 16px !important;
-        }
-
-        .card-tag {
-            font-size: 1rem !important;
-            margin-bottom: 8px !important;
-        }
-
-        .card-title {
-            font-size: 1.15rem !important;
-            margin-bottom: 8px !important;
-        }
-
-        .card-desc {
-            font-size: 1rem !important;
-            margin-top: 10px !important;
-            line-height: 1.5 !important;
-        }
-
-        .lightbox-overlay {
-            width: 100% !important;
-            height: 100dvh !important;
-            padding: 16px !important;
-        }
-
-        .lightbox-close {
-            top: calc(14px + env(safe-area-inset-top, 0px)) !important;
-            right: 18px !important;
-            font-size: 34px !important;
-        }
-    }
