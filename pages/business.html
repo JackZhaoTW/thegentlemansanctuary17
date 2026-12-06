@@ -56,6 +56,7 @@
                   data-netlify="true" netlify-honeypot="bot-field">
                 <!-- Netlify 需要這個欄位來辨識表單 -->
                 <input type="hidden" name="form-name" value="business-inquiry">
+                <input type="hidden" name="subject" value="【紳室】商務合作新洽詢">
 
                 <!-- 防垃圾訊息：真人看不到，機器人會誤填 -->
                 <p class="biz-hp" aria-hidden="true">
@@ -64,18 +65,18 @@
 
                 <div class="biz-row">
                     <div class="biz-field">
-                        <label for="company">公司／單位名稱</label>
+                        <label for="company">公司／單位名稱*</label>
                         <input type="text" id="company" name="company" autocomplete="organization" required>
                     </div>
                     <div class="biz-field">
-                        <label for="name">聯絡人姓名</label>
+                        <label for="name">聯絡人姓名*</label>
                         <input type="text" id="name" name="name" autocomplete="name" required>
                     </div>
                 </div>
 
                 <div class="biz-row">
                     <div class="biz-field">
-                        <label for="email">E-Mail</label>
+                        <label for="email">E-Mail*</label>
                         <input type="email" id="email" name="email" autocomplete="email" inputmode="email" required>
                     </div>
                     <div class="biz-field">
@@ -85,7 +86,7 @@
                 </div>
 
                 <div class="biz-field">
-                    <label for="topic">合作類型</label>
+                    <label for="topic">合作類型*</label>
                     <select id="topic" name="topic" required>
                         <option value="" selected disabled>請選擇</option>
                         <option value="企業客製化贈禮">企業客製化贈禮</option>
@@ -96,8 +97,8 @@
                 </div>
 
                 <div class="biz-field">
-                    <label for="message">合作內容說明</label>
-                    <textarea id="message" name="message" placeholder="請簡述您的需求、預算範圍、預計日期或數量等" required></textarea>
+                    <label for="message">合作內容說明*</label>
+                    <textarea id="message" name="message" placeholder="請簡述您的需求、預算範圍、預計日期或數量等" maxlength="2000" required></textarea>
                 </div>
 
                 <div class="biz-consent">
