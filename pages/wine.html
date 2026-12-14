@@ -1,322 +1,416 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="歡迎來到The Gentleman's Sanctuary｜紳室">
-    <title>The Gentleman's Sanctuary｜紳室</title>
-    <link rel="icon" type="image/png" href="../images/logo.png">
-    <link rel="Stylesheet" href="../css/base.css">
-    <link rel="Stylesheet" href="../css/wine.css">
+    <title>精選酒款｜The Gentleman's Sanctuary｜紳室</title>
+    <meta name="description" content="侍酒師 J.Z. 親自品飲挑選的香檳與氣泡酒、白酒、紅酒、甜酒，以及礦泉水與無酒精飲品。歡迎透過官方 LINE 詢價。">
+    <link rel="canonical" href="https://thegentlemansanctuary17.netlify.app/pages/wine.html">
+    <meta name="theme-color" content="#142639">
+
+    <!-- 網站圖示 -->
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/opt/favicon-32.png">
+    <link rel="apple-touch-icon" href="../images/opt/apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <!-- 已確認年齡的訪客：在畫面出現前就隱藏年齡視窗（需放在 CSS 之前） -->
+    <script src="../js/age-check.js"></script>
+    <noscript><link rel="stylesheet" href="../css/noscript.css"></noscript>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Zen+Old+Mincho:wght@400;500;600;700;900&family=Montserrat:wght@400;500&family=Noto+Serif+TC:wght@400;500;700&family=Sawarabi+Mincho:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~%C2%A9%C3%88%C3%8D%C3%97%C3%A1%C3%A9%C3%AD%C3%B1%E2%80%94%E2%86%92%E3%80%80%E3%80%81%E3%80%82%E3%80%87%E3%80%8A%E3%80%8B%E3%80%8C%E3%80%8D%E3%80%90%E3%80%91%E4%B8%80%E4%B8%89%E4%B8%8A%E4%B8%8B%E4%B8%8D%E4%B8%A6%E4%B8%AD%E4%B8%BB%E4%B9%8B%E4%B9%9D%E4%B9%9F%E4%BA%86%E4%BA%8B%E4%BA%8C%E4%BA%92%E4%BA%94%E4%BA%9B%E4%BA%A4%E4%BA%BA%E4%BB%96%E4%BB%A3%E4%BB%A4%E4%BB%A5%E4%BB%B6%E4%BB%BB%E4%BB%BD%E4%BC%81%E4%BC%BA%E4%BC%BC%E4%BD%86%E4%BD%8D%E4%BD%95%E4%BD%9C%E4%BD%A0%E4%BD%BF%E4%BE%86%E4%BE%8D%E4%BE%9B%E4%BE%9D%E4%BF%82%E4%BF%9D%E4%BF%A1%E4%BF%AE%E5%80%8B%E5%80%91%E5%81%9A%E5%81%9C%E5%81%A5%E5%82%99%E5%83%85%E5%83%B9%E5%84%98%E5%84%AA%E5%84%B2%E5%85%85%E5%85%88%E5%85%8D%E5%85%A5%E5%85%A7%E5%85%A8%E5%85%AB%E5%85%AC%E5%85%AD%E5%85%B6%E5%85%B7%E5%86%8D%E5%87%BA%E5%88%86%E5%88%97%E5%88%A5%E5%88%A9%E5%88%AA%E5%88%B0%E5%88%B6%E5%88%BB%E5%89%8D%E5%89%9B%E5%8A%83%E5%8A%A0%E5%8A%A9%E5%8B%95%E5%8B%99%E5%8B%BF%E5%8C%96%E5%8D%80%E5%8D%81%E5%8D%94%E5%8D%B3%E5%8E%9F%E5%8F%83%E5%8F%8A%E5%8F%96%E5%8F%97%E5%8F%A3%E5%8F%A6%E5%8F%AA%E5%8F%AF%E5%8F%B8%E5%90%88%E5%90%89%E5%90%8C%E5%90%8D%E5%90%A6%E5%91%8A%E5%91%B3%E5%93%81%E5%93%AA%E5%94%AE%E5%95%86%E5%95%8F%E5%95%9F%E5%96%9D%E5%96%AE%E5%99%A8%E5%9B%9B%E5%9B%9E%E5%9B%A0%E5%9C%8D%E5%9C%93%E5%9C%96%E5%9C%A8%E5%9C%B0%E5%9D%80%E5%9E%8B%E5%A0%B4%E5%A1%8A%E5%A1%AB%E5%A2%9E%E5%A4%96%E5%A4%9A%E5%A4%A7%E5%A4%A9%E5%A5%91%E5%A5%BD%E5%A6%82%E5%A7%8B%E5%A7%93%E5%AD%90%E5%AD%97%E5%AD%98%E5%AE%83%E5%AE%89%E5%AE%8C%E5%AE%98%E5%AE%9A%E5%AE%A2%E5%AE%A4%E5%AE%B3%E5%AE%B4%E5%AE%B9%E5%AF%84%E5%AF%A6%E5%AF%AB%E5%B0%87%E5%B0%88%E5%B0%8D%E5%B0%B1%E5%B6%BA%E5%B7%A5%E5%B7%B1%E5%B7%B2%E5%B8%83%E5%B8%AB%E5%B8%B3%E5%B8%B8%E5%B9%95%E5%B9%AB%E5%B9%B4%E5%B9%BE%E5%BA%AB%E5%BA%B7%E5%BB%A3%E5%BB%B3%E5%BC%8F%E5%BD%BC%E5%BE%85%E5%BE%88%E5%BE%8B%E5%BE%8C%E5%BE%97%E5%BE%9E%E5%BF%83%E5%BF%85%E5%BF%AB%E6%81%AF%E6%82%A8%E6%83%A0%E6%83%B3%E6%84%8F%E6%84%9F%E6%85%B6%E6%87%89%E6%88%80%E6%88%90%E6%88%91%E6%88%96%E6%88%B6%E6%89%80%E6%89%8B%E6%89%8D%E6%89%BE%E6%8A%8A%E6%8A%B1%E6%8C%91%E6%8E%A5%E6%8F%90%E6%90%AD%E6%93%87%E6%94%AF%E6%94%B6%E6%94%B9%E6%94%BE%E6%94%BF%E6%95%88%E6%95%B4%E6%95%B8%E6%96%99%E6%96%B0%E6%96%B9%E6%96%BC%E6%97%81%E6%97%A5%E6%98%8E%E6%98%93%E6%98%AF%E6%99%81%E6%99%82%E6%9B%B4%E6%9C%80%E6%9C%83%E6%9C%88%E6%9C%89%E6%9C%8D%E6%9C%9F%E6%9C%AA%E6%9C%AC%E6%9D%AF%E6%9E%90%E6%9E%B6%E6%9F%A5%E6%A0%BC%E6%A1%82%E6%A1%86%E6%A1%88%E6%A1%8C%E6%A5%AD%E6%A7%8B%E6%A8%99%E6%A9%9F%E6%AA%B3%E6%AC%84%E6%AC%8A%E6%AC%A1%E6%AC%BE%E6%AD%89%E6%AD%A1%E6%AD%A2%E6%AD%A3%E6%AD%A4%E6%AD%B2%E6%AF%8F%E6%B0%A3%E6%B0%B4%E6%B1%82%E6%B2%92%E6%B3%89%E6%B3%95%E6%B3%A1%E6%B3%A8%E6%B4%8B%E6%B4%BD%E6%B5%81%E6%B6%88%E6%B6%89%E6%B8%85%E6%BA%96%E6%BB%BF%E7%80%8F%E7%81%A3%E7%82%BA%E7%84%99%E7%84%A1%E7%84%A6%E7%85%A7%E7%89%87%E7%89%88%E7%89%B9%E7%8F%BE%E7%90%86%E7%93%B6%E7%94%9C%E7%94%A8%E7%94%B1%E7%95%99%E7%95%A2%E7%95%A5%E7%95%B6%E7%99%BD%E7%9A%84%E7%9B%A4%E7%9B%AE%E7%9B%B4%E7%9B%B8%E7%9C%8B%E7%9C%9F%E7%9E%AC%E7%A2%BA%E7%A4%A6%E7%A4%BA%E7%A5%9D%E7%A6%81%E7%A6%AE%E7%A7%81%E7%A7%9F%E7%A7%BB%E7%A8%80%E7%A8%B1%E7%AA%97%E7%AB%99%E7%AC%AC%E7%AD%89%E7%AD%94%E7%AD%96%E7%AE%97%E7%AE%A1%E7%AE%B1%E7%AF%80%E7%AF%84%E7%B0%A1%E7%B1%A4%E7%B2%89%E7%B2%BE%E7%B4%80%E7%B4%84%E7%B4%85%E7%B4%B3%E7%B5%84%E7%B5%A1%E7%B5%A6%E7%B6%93%E7%B6%B2%E7%B7%9A%E7%B9%AB%E7%B9%BC%E7%BA%8C%E7%BE%8E%E7%BE%A4%E7%BE%A9%E8%80%83%E8%80%85%E8%80%8C%E8%81%8A%E8%81%9A%E8%81%AF%E8%81%BD%E8%83%BD%E8%87%AA%E8%87%B3%E8%87%BA%E8%88%87%E8%88%9E%E8%88%AC%E8%8A%B1%E8%8B%A5%E8%8C%89%E8%8C%B6%E8%8E%89%E8%8F%9C%E8%8F%AF%E8%8F%B8%E8%90%84%E8%91%97%E8%91%A1%E8%92%90%E8%97%8F%E8%99%95%E8%99%9F%E8%A1%8C%E8%A1%A8%E8%A2%AB%E8%A3%9C%E8%A3%9D%E8%A3%BD%E8%A4%87%E8%A6%81%E8%A6%86%E8%A6%8F%E8%A6%96%E8%A6%AA%E8%A6%BD%E8%A8%82%E8%A8%88%E8%A8%8A%E8%A8%97%E8%A8%98%E8%A8%B4%E8%A9%A2%E8%A9%B1%E8%AA%8D%E8%AA%9E%E8%AA%A4%E8%AA%AA%E8%AB%87%E8%AB%8B%E8%AB%96%E8%AB%AE%E8%AC%9D%E8%AD%89%E8%AD%98%E8%AD%A6%E8%AD%B7%E8%AE%80%E8%AE%93%E8%AE%9A%E8%B1%A1%E8%B2%A8%E8%B2%BB%E8%B3%87%E8%B4%88%E8%B5%B0%E8%B5%B7%E8%B7%9F%E8%B7%B3%E8%B9%A4%E8%BC%89%E8%BE%A8%E8%BF%8E%E8%BF%B0%E8%BF%BD%E9%80%81%E9%80%8F%E9%80%90%E9%80%94%E9%80%99%E9%80%A3%E9%80%B1%E9%80%B2%E9%81%8B%E9%81%8E%E9%81%93%E9%81%A9%E9%81%B8%E9%82%A3%E9%83%A8%E9%83%B5%E9%83%BD%E9%85%8D%E9%85%92%E9%87%8D%E9%87%8F%E9%8C%84%E9%8D%B5%E9%96%89%E9%96%8B%E9%96%93%E9%96%B1%E9%97%9C%E9%99%90%E9%99%A4%E9%9A%9B%E9%9A%A8%E9%9A%B1%E9%9B%86%E9%9B%A2%E9%9B%BB%E9%9C%80%E9%9D%A2%E9%9F%BB%E9%A0%81%E9%A0%85%E9%A0%90%E9%A0%98%E9%A1%8C%E9%A1%9E%E9%A1%A7%E9%A1%AF%E9%A3%B2%E9%A4%90%E9%A6%96%E9%A6%99%E9%A7%95%E9%A9%97%E9%BB%9E%E9%BD%A1%EF%BC%88%EF%BC%89%EF%BC%8C%EF%BC%8F%EF%BC%9A%EF%BC%9B%EF%BC%9F%EF%BD%9C">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/wine.css">
 
-    <!-- Open Graph（LINE、Facebook、IG 等社群預覽主要讀取這組） -->
+    <!-- Open Graph（LINE、Facebook、IG 等社群分享預覽） -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="zh_TW">
     <meta property="og:site_name" content="The Gentleman's Sanctuary｜紳室">
-    <meta property="og:title" content="The Gentleman's Sanctuary｜紳室">
-    <meta property="og:description" content="歡迎來到The Gentleman's Sanctuary｜紳室">
+    <meta property="og:title" content="精選酒款｜The Gentleman's Sanctuary｜紳室">
+    <meta property="og:description" content="侍酒師 J.Z. 親自品飲挑選的香檳與氣泡酒、白酒、紅酒、甜酒，以及礦泉水與無酒精飲品。歡迎透過官方 LINE 詢價。">
     <meta property="og:url" content="https://thegentlemansanctuary17.netlify.app/pages/wine.html">
-    <meta property="og:image" content="https://thegentlemansanctuary17.netlify.app/images/logo-horizontal.png">
+    <meta property="og:image" content="https://thegentlemansanctuary17.netlify.app/images/opt/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The Gentleman's Sanctuary 品牌標誌">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
-    <!--頂端好友加入優惠Promote-->
-    <a href="https://lin.ee/ZXi6eYP" target="_blank" class="top-promo-bar">
-        點選加入官方 LINE 領取，享免運優惠 →
-    </a>
+<body class="page-wine">
+    <a class="skip-link" href="#main">跳到主要內容</a>
 
-    <!--LOGO 與分類標題-->
+    <!-- 頂端：加入官方 LINE 優惠 -->
+    <aside aria-label="優惠訊息">
+        <a href="https://lin.ee/ZXi6eYP" target="_blank" rel="noopener" class="top-promo-bar">
+            加入官方 LINE，取得最新酒款與優惠資訊 →<span class="visually-hidden">（另開視窗）</span>
+        </a>
+    </aside>
+
+    <!-- LOGO 與主選單 -->
     <div class="top-header-wrap">
-        <button id="menuBtn" class="menu-btn" type="button" aria-label="開啟選單" aria-expanded="false">&#9776;</button>
         <header>
-            <h1><a href="../index.html" class="logo-link">The Gentleman's Sanctuary｜紳室</a></h1>
-            <nav id="navMenu" class="nav-menu">
+            <div class="site-logo">
+                <a href="../">
+                    <picture>
+                        <source srcset="../images/opt/logo-header.webp" type="image/webp">
+                        <img src="../images/opt/logo-header.png" alt="The Gentleman's Sanctuary｜紳室 首頁" width="900" height="422">
+                    </picture>
+                </a>
+            </div>
+            <button id="menuBtn" class="menu-btn" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="navMenu">
+                <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+                <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+            </button>
+            <nav id="navMenu" class="nav-menu" aria-label="主選單">
                 <ul>
-                    <li><a href="../index.html">關於我們</a></li>
-                    <li><a href="./wine.html">精選酒款</a></li>
+                    <li><a href="../">關於我們</a></li>
+                    <li><a href="./wine.html" aria-current="page">精選酒款</a></li>
                     <li><a href="./business.html">商務合作</a></li>
                 </ul>
             </nav>
-            <p>Curated by J.Z., Somm</p>
+            <p class="site-tagline">Curated by J.Z., Sommelier</p>
         </header>
     </div>
-    <!--主網頁結構，可更動範圍-->
-    <main>
-    <!-- 分類頁籤列 -->
-    <div class="tabs-container">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">All 全部</button>
-        <button class="tab-btn" onclick="filterCategory('bundle', this)">Curated Bundles 精選組合</button>
-        <button class="tab-btn" onclick="filterCategory('champagne-Sparkling', this)">Champagne & Sparkling 香檳與氣泡酒</button>
-        <button class="tab-btn" onclick="filterCategory('whitewine', this)">White Wine 白葡萄酒</button>
-        <button class="tab-btn" onclick="filterCategory('rosewine', this)">Rose Wine 粉紅酒</button>
-        <button class="tab-btn" onclick="filterCategory('redwine', this)">Red Wine 紅葡萄酒</button>
-        <button class="tab-btn" onclick="filterCategory('sweetwine', this)">Sweet Wine 甜酒</button>
-        <button class="tab-btn" onclick="filterCategory('sake', this)">Sake 清酒</button>
-        <button class="tab-btn" onclick="filterCategory('mineralwater', this)">Mineral Water 礦泉水</button>
-        <button class="tab-btn" onclick="filterCategory('nonalcoholic', this)">Non-Alcoholic 無酒精</button>
-       
-    </div>
 
-    <!-- 主要內容展示區 -->
-    <div class="container">
-        <div class="product-grid">
-
-            <!-- 卡片 1：Red Wine -->
-            <div class="card" data-category="champagne-Sparkling">
-                <div class="card-img-wrap">
-                    <img src="../images/8.jpg" alt="Cremant d'Alsace">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">ALSACE, FRANCE</div>
-                    <h3 class="card-title">2020<br>Jean-Claude Buecher<br>Crèmant d'Alsace "Reflets"</h3>
-                    <p class="card-desc">NT $1,200</p>
-                </div>
-            </div>
-
-            <div class="card" data-category="champagne-Sparkling">
-                <div class="card-img-wrap">
-                    <img src="../images/10.jpg" alt="Spanish Sparkling Wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">PENEDÈS, SPAIN</div>
-                    <h3 class="card-title">2019<br>Clos Lentiscus<br>Gubi Gubi</h3>
-                    <p class="card-desc">NT $1,600</p>
-                </div>
-            </div>
-
-            <!-- 卡片 2：White Wine -->
-            <div class="card" data-category="whitewine">
-                <div class="card-img-wrap">
-                    <img src="../images/16.jpg" alt="white wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">BOURGOGNE, FRANCE</div>
-                    <h3 class="card-title">2024<br>Domaine Carrette<br>Pouilly-Fuissé</h3>
-                    <p class="card-desc">NT $1,200</p>
-                </div>
-            </div>
-
-            <div class="card" data-category="whitewine">
-                <div class="card-img-wrap">
-                    <img src="../images/18.jpg" alt="white wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">LANGUEDOC ROUSSILLON, FRANCE</div>
-                    <h3 class="card-title">2016<br>Domaine Jones<br>"La Perle Rare"<br>Grenache Gris</h3>
-                    <p class="card-desc">NT $2,200</p>
-                </div>
-            </div>
-
-             <div class="card" data-category="whitewine">
-                <div class="card-img-wrap">
-                    <img src="../images/2.jpg" alt="white wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">RÍAS BAIXAS, FRANCE</div>
-                    <h3 class="card-title">2024<br>Fento Wines<br>"Areas de Pedraneira"<br>Albariño</h3>
-                    <p class="card-desc">NT $1,500 售罄</p>
-                </div>
-            </div>
- 
-            <div class="card" data-category="whitewine">
-                <div class="card-img-wrap">
-                    <img src="../images/14.jpg" alt="white wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">Islas Canarias, SPAIN</div>
-                    <h3 class="card-title">2023<br>Evinate<br>"Táganan" Blanco</h3>
-                    <p class="card-desc">NT $1,980</p>
-                </div>
-            </div>
-
-            <!-- 卡片 3：Red Wine -->
-            <div class="card" data-category="redwine">
-                <div class="card-img-wrap">
-                    <img src="../images/20.jpg" alt="red wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">BOURGOGNE, FRANCE</div>
-                    <h3 class="card-title">2022<br>Domaine Thernard<br>Givry 1er Cru<br>"Clos Saint-Pierre" Monopole</h3>
-                    <p class="card-desc">NT $2,000</p>
-                </div>
-            </div>
- 
-            <div class="card" data-category="redwine">
-                <div class="card-img-wrap">
-                    <img src="" alt="red wine"><!-- 這裡的 src 屬性應該填入圖片的路徑 -->
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">BOURGOGNE, FRANCE</div>
-                    <h3 class="card-title">2023<br>Domaine Ragot<br>Givry 1er Cru<br>"Les Grands Pretans"</h3>
-                    <p class="card-desc">NT $1,600</p>
-                </div>
-            </div>
-
-            <div class="card" data-category="redwine">
-                <div class="card-img-wrap">
-                    <img src="../images/4.jpg" alt="red wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">BOURGOGNE, FRANCE</div>
-                    <h3 class="card-title">2021<br>Domaine Alexandre Parigot<br>"Les Riottes"</h3>
-                    <p class="card-desc">NT $2,400</p>
-                </div>
-            </div>
-
-            <!-- 卡片 4：Sweet Wine -->
-            <div class="card" data-category="sweetwine">
-                <div class="card-img-wrap">
-                    <img src="../images/12.jpg" alt="Sweet Wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">BORDEAUX, FRANCE</div>
-                    <h3 class="card-title">2023<br>Maison Sichel<br>Sauternes 375ml</h3>
-                    <p class="card-desc">NT $850</p>
-                </div>
-            </div>
-
-            <div class="card" data-category="sweetwine">
-                <div class="card-img-wrap">
-                    <img src="../images/6.jpg" alt="Sweet Wine">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">ALSACE, FRANCE</div>
-                    <h3 class="card-title">2019<br>Maison Willm<br>Alsace Grand Cru "Kerchberg de Barr"<br>Gewürztraminer</h3>
-                    <p class="card-desc">NT $1,600</p>
-                </div>
-            </div>
-
-            <!-- 卡片 4：Mineral Water -->
-            <div class="card" data-category="mineralwater">
-                <div class="card-img-wrap">
-                    <img src="../images/22.jpg" alt="mineral water">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">GRAND BORDEAUX, FRANCE</div>
-                    <h3 class="card-title">Abatilles 750ml<br>Sparkling and Still</h3>
-                    <p class="card-desc">NT$ 180/145 /瓶<br>NT$ 2,160/1,920 /箱/ 12 瓶</p>
-                </div>
-            </div>
-
-            <div class="card" data-category="mineralwater">
-                <div class="card-img-wrap">
-                    <img src="../images/24.jpg" alt="mineral water">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">CORSICA, FRANCE</div>
-                    <h3 class="card-title">Orezza 1000ml<br>Sparkling and Still</h3>
-                    <p class="card-desc">NT$ 280/瓶<br>NT$ 2,700/箱/ 6 瓶</p>
-                </div>
-            </div>
-
-             <div class="card" data-category="nonalcoholic">
-                <div class="card-img-wrap">
-                    <img src="../images/32.jpg" alt="Non-Alcoholic">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">ENGLAND</div>
-                    <h3 class="card-title">Saicho 200ml<br>《茉莉花之舞》<br>《大吉嶺之華》<br>《焙茶之韻》<br>《桂花之戀》</h3>
-                    <p class="card-desc">NT $350/瓶<br>NT $7,200/箱/ 24 瓶</p>
-                </div>
-            </div>
-            
-            <div class="card" data-category="nonalcoholic">
-                <div class="card-img-wrap">
-                    <img src="../images/30.jpg" alt="Non-Alcoholic">
-                </div>
-                <div class="card-content">
-                    <div class="card-tag">ENGLAND</div>
-                    <h3 class="card-title">Saicho 750ml<br>《茉莉花之舞》<br>《大吉嶺之華》<br>《焙茶之韻》<br>《桂花之戀》</h3>
-                    <p class="card-desc">NT $1,200/瓶<br>NT $6,480/ 6 瓶</p>
-                </div>
-            </div>
-
-           
+    <main id="main" tabindex="-1">
+        <div class="wine-intro">
+            <h1 id="main-title" tabindex="-1">精選酒款</h1>
+            <p>想找特定場合、預算或餐點的搭配，歡迎直接透過官方 LINE 詢問。</p>
         </div>
-    </div>
+
+        <!-- 分類頁籤（沒有酒款的分類會自動隱藏） -->
+        <div class="tabs-container" role="group" aria-label="酒款分類">
+            <button class="tab-btn active" type="button" data-filter="all" aria-pressed="true"><span class="tab-zh">全部</span></button>
+            <button class="tab-btn" type="button" data-filter="bundle" aria-pressed="false" hidden><span class="tab-zh">精選組合</span></button>
+            <button class="tab-btn" type="button" data-filter="sparkling" aria-pressed="false"><span class="tab-zh">香檳與氣泡酒</span></button>
+            <button class="tab-btn" type="button" data-filter="whitewine" aria-pressed="false"><span class="tab-zh">白葡萄酒</span></button>
+            <button class="tab-btn" type="button" data-filter="rosewine" aria-pressed="false" hidden><span class="tab-zh">粉紅酒</span></button>
+            <button class="tab-btn" type="button" data-filter="redwine" aria-pressed="false"><span class="tab-zh">紅葡萄酒</span></button>
+            <button class="tab-btn" type="button" data-filter="sweetwine" aria-pressed="false"><span class="tab-zh">甜酒</span></button>
+            <button class="tab-btn" type="button" data-filter="sake" aria-pressed="false" hidden><span class="tab-zh">清酒</span></button>
+            <button class="tab-btn" type="button" data-filter="mineralwater" aria-pressed="false"><span class="tab-zh">礦泉水</span></button>
+            <button class="tab-btn" type="button" data-filter="nonalcoholic" aria-pressed="false"><span class="tab-zh">無酒精</span></button>
+        </div>
+
+        <div class="container">
+            <h2 class="visually-hidden">酒款列表</h2>
+            <ul class="product-grid" id="productGrid">
+                <li class="card" data-category="sparkling">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/8.jpg" aria-label="放大查看 2020 Jean-Claude Buecher Crémant d&#x27;Alsace Reflets 的照片">
+                            <picture>
+                                <source srcset="../images/opt/8-600.webp" type="image/webp">
+                                <img src="../images/opt/8-600.jpg" alt="2020 Jean-Claude Buecher Crémant d&#x27;Alsace Reflets 酒瓶照片" width="600" height="750" loading="eager" fetchpriority="high" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">ALSACE, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2020</span> <span class="producer">Jean-Claude Buecher</span> <span class="cuvee">Crémant d'Alsace "Reflets"</span></h3>
+                        <p class="card-desc">NT$1,200</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2020%20Jean-Claude%20Buecher%20Cr%C3%A9mant%20d%27Alsace%20Reflets%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2020 Jean-Claude Buecher Crémant d&#x27;Alsace Reflets（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="sparkling">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/10.jpg" aria-label="放大查看 2019 Clos Lentiscus Gubi Gubi 的照片">
+                            <picture>
+                                <source srcset="../images/opt/10-600.webp" type="image/webp">
+                                <img src="../images/opt/10-600.jpg" alt="2019 Clos Lentiscus Gubi Gubi 酒瓶照片" width="600" height="750" loading="eager" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">PENEDÈS, SPAIN</p>
+                        <h3 class="card-title"><span class="vintage">2019</span> <span class="producer">Clos Lentiscus</span> <span class="cuvee">Gubi Gubi</span></h3>
+                        <p class="card-desc">NT$1,600</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2019%20Clos%20Lentiscus%20Gubi%20Gubi%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2019 Clos Lentiscus Gubi Gubi（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="whitewine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/16.jpg" aria-label="放大查看 2024 Domaine Carrette Pouilly-Fuissé 的照片">
+                            <picture>
+                                <source srcset="../images/opt/16-600.webp" type="image/webp">
+                                <img src="../images/opt/16-600.jpg" alt="2024 Domaine Carrette Pouilly-Fuissé 酒瓶照片" width="600" height="750" loading="eager" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">BOURGOGNE, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2024</span> <span class="producer">Domaine Carrette</span> <span class="cuvee">Pouilly-Fuissé</span></h3>
+                        <p class="card-desc">NT$1,200</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2024%20Domaine%20Carrette%20Pouilly-Fuiss%C3%A9%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2024 Domaine Carrette Pouilly-Fuissé（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="whitewine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/18.jpg" aria-label="放大查看 2016 Domaine Jones La Perle Rare Grenache Gris 的照片">
+                            <picture>
+                                <source srcset="../images/opt/18-600.webp" type="image/webp">
+                                <img src="../images/opt/18-600.jpg" alt="2016 Domaine Jones La Perle Rare Grenache Gris 酒瓶照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">LANGUEDOC-ROUSSILLON, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2016</span> <span class="producer">Domaine Jones</span> <span class="cuvee">"La Perle Rare" Grenache Gris</span></h3>
+                        <p class="card-desc">NT$2,200</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2016%20Domaine%20Jones%20La%20Perle%20Rare%20Grenache%20Gris%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2016 Domaine Jones La Perle Rare Grenache Gris（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card is-soldout" data-category="whitewine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/2.jpg" aria-label="放大查看 2024 Fento Wines Areas de Pedraneira Albariño 的照片">
+                            <picture>
+                                <source srcset="../images/opt/2-600.webp" type="image/webp">
+                                <img src="../images/opt/2-600.jpg" alt="2024 Fento Wines Areas de Pedraneira Albariño 酒瓶照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">RÍAS BAIXAS, SPAIN</p>
+                        <h3 class="card-title"><span class="vintage">2024</span> <span class="producer">Fento Wines</span> <span class="cuvee">"Areas de Pedraneira" Albariño</span></h3>
+                        <p class="card-desc">NT$1,500<span class="visually-hidden">，</span><span class="badge">已售完</span></p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E9%A1%9E%E4%BC%BC%E3%80%8C2024%20Fento%20Wines%20Areas%20de%20Pedraneira%20Albari%C3%B1o%E3%80%8D%E7%9A%84%E9%85%92%E6%AC%BE" target="_blank" rel="noopener">LINE 詢問類似酒款<span class="visually-hidden">：2024 Fento Wines Areas de Pedraneira Albariño（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="whitewine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/14.jpg" aria-label="放大查看 2023 Envínate Táganan Blanco 的照片">
+                            <picture>
+                                <source srcset="../images/opt/14-600.webp" type="image/webp">
+                                <img src="../images/opt/14-600.jpg" alt="2023 Envínate Táganan Blanco 酒瓶照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">ISLAS CANARIAS, SPAIN</p>
+                        <h3 class="card-title"><span class="vintage">2023</span> <span class="producer">Envínate</span> <span class="cuvee">"Táganan" Blanco</span></h3>
+                        <p class="card-desc">NT$1,980</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2023%20Env%C3%ADnate%20T%C3%A1ganan%20Blanco%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2023 Envínate Táganan Blanco（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="redwine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/20.jpg" aria-label="放大查看 2022 Domaine Thénard Givry 1er Cru Clos Saint-Pierre Monopole 的照片">
+                            <picture>
+                                <source srcset="../images/opt/20-600.webp" type="image/webp">
+                                <img src="../images/opt/20-600.jpg" alt="2022 Domaine Thénard Givry 1er Cru Clos Saint-Pierre Monopole 酒瓶照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">BOURGOGNE, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2022</span> <span class="producer">Domaine Thénard</span> <span class="cuvee">Givry 1er Cru "Clos Saint-Pierre" Monopole</span></h3>
+                        <p class="card-desc">NT$2,000</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2022%20Domaine%20Th%C3%A9nard%20Givry%201er%20Cru%20Clos%20Saint-Pierre%20Monopole%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2022 Domaine Thénard Givry 1er Cru Clos Saint-Pierre Monopole（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="redwine">
+                    <div class="card-img-wrap">
+                        <div class="card-img-placeholder" role="img" aria-label="照片準備中">
+                            <img src="../images/opt/icon-192.png" alt="" width="192" height="192" loading="lazy">
+                            <span>照片準備中</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">BOURGOGNE, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2023</span> <span class="producer">Domaine Ragot</span> <span class="cuvee">Givry 1er Cru "Les Grands Pretans"</span></h3>
+                        <p class="card-desc">NT$1,600</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2023%20Domaine%20Ragot%20Givry%201er%20Cru%20Les%20Grands%20Pretans%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2023 Domaine Ragot Givry 1er Cru Les Grands Pretans（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="redwine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/4.jpg" aria-label="放大查看 2021 Domaine Alexandre Parigot Pommard Les Riottes 的照片">
+                            <picture>
+                                <source srcset="../images/opt/4-600.webp" type="image/webp">
+                                <img src="../images/opt/4-600.jpg" alt="2021 Domaine Alexandre Parigot Pommard Les Riottes 酒瓶照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">BOURGOGNE, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2021</span> <span class="producer">Domaine Alexandre Parigot</span> <span class="cuvee">Pommard "Les Riottes"</span></h3>
+                        <p class="card-desc">NT$2,400</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2021%20Domaine%20Alexandre%20Parigot%20Pommard%20Les%20Riottes%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2021 Domaine Alexandre Parigot Pommard Les Riottes（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="sweetwine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/12.jpg" aria-label="放大查看 2023 Maison Sichel Sauternes 375ml 的照片">
+                            <picture>
+                                <source srcset="../images/opt/12-600.webp" type="image/webp">
+                                <img src="../images/opt/12-600.jpg" alt="2023 Maison Sichel Sauternes 375ml 酒瓶照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">BORDEAUX, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2023</span> <span class="producer">Maison Sichel</span> <span class="cuvee">Sauternes 375ml</span></h3>
+                        <p class="card-desc">NT$850</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2023%20Maison%20Sichel%20Sauternes%20375ml%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2023 Maison Sichel Sauternes 375ml（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="sweetwine">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/6.jpg" aria-label="放大查看 2019 Maison Willm Alsace Grand Cru Kirchberg de Barr Gewurztraminer 的照片">
+                            <picture>
+                                <source srcset="../images/opt/6-600.webp" type="image/webp">
+                                <img src="../images/opt/6-600.jpg" alt="2019 Maison Willm Alsace Grand Cru Kirchberg de Barr Gewurztraminer 酒瓶照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">ALSACE, FRANCE</p>
+                        <h3 class="card-title"><span class="vintage">2019</span> <span class="producer">Maison Willm</span> <span class="cuvee">Alsace Grand Cru "Kirchberg de Barr" Gewurztraminer</span></h3>
+                        <p class="card-desc">NT$1,600</p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8C2019%20Maison%20Willm%20Alsace%20Grand%20Cru%20Kirchberg%20de%20Barr%20Gewurztraminer%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：2019 Maison Willm Alsace Grand Cru Kirchberg de Barr Gewurztraminer（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="mineralwater">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/22.jpg" aria-label="放大查看 Abatilles 750ml Sparkling &amp; Still 的照片">
+                            <picture>
+                                <source srcset="../images/opt/22-600.webp" type="image/webp">
+                                <img src="../images/opt/22-600.jpg" alt="Abatilles 750ml Sparkling &amp; Still 商品照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">ARCACHON, FRANCE</p>
+                        <h3 class="card-title"><span class="producer">Abatilles 750ml</span> <span class="cuvee">Sparkling &amp; Still</span></h3>
+                        <p class="card-desc">NT$200／160<small>整箱 12 瓶 NT$2,160／1,920</small></p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8CAbatilles%20750ml%20Sparkling%20%26%20Still%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：Abatilles 750ml Sparkling &amp; Still（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="mineralwater">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/24.jpg" aria-label="放大查看 Orezza 1000ml Sparkling &amp; Still 的照片">
+                            <picture>
+                                <source srcset="../images/opt/24-600.webp" type="image/webp">
+                                <img src="../images/opt/24-600.jpg" alt="Orezza 1000ml Sparkling &amp; Still 商品照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">CORSE, FRANCE</p>
+                        <h3 class="card-title"><span class="producer">Orezza 1000ml</span> <span class="cuvee">Sparkling &amp; Still</span></h3>
+                        <p class="card-desc">NT$500<small>整箱 6 瓶 NT$2,700</small></p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8COrezza%201000ml%20Sparkling%20%26%20Still%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：Orezza 1000ml Sparkling &amp; Still（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="nonalcoholic">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/32.jpg" aria-label="放大查看 Saicho 200ml 茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀 的照片">
+                            <picture>
+                                <source srcset="../images/opt/32-600.webp" type="image/webp">
+                                <img src="../images/opt/32-600.jpg" alt="Saicho 200ml 茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀 商品照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">ENGLAND</p>
+                        <h3 class="card-title"><span class="producer">Saicho 200ml</span> <span class="cuvee">茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀</span></h3>
+                        <p class="card-desc">NT$350 每瓶<small>整箱 24 瓶 NT$7,200</small></p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8CSaicho%20200ml%20%E8%8C%89%E8%8E%89%E8%8A%B1%E4%B9%8B%E8%88%9E%E3%80%81%E5%A4%A7%E5%90%89%E5%B6%BA%E4%B9%8B%E8%8F%AF%E3%80%81%E7%84%99%E8%8C%B6%E4%B9%8B%E9%9F%BB%E3%80%81%E6%A1%82%E8%8A%B1%E4%B9%8B%E6%88%80%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：Saicho 200ml 茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀（另開視窗）</span></a>
+                    </div>
+                </li>
+                <li class="card" data-category="nonalcoholic">
+                    <div class="card-img-wrap">
+                        <button class="zoom" type="button" data-full="../images/30.jpg" aria-label="放大查看 Saicho 750ml 茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀 的照片">
+                            <picture>
+                                <source srcset="../images/opt/30-600.webp" type="image/webp">
+                                <img src="../images/opt/30-600.jpg" alt="Saicho 750ml 茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀 商品照片" width="600" height="750" loading="lazy" decoding="async">
+                            </picture>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-tag">ENGLAND</p>
+                        <h3 class="card-title"><span class="producer">Saicho 750ml</span> <span class="cuvee">茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀</span></h3>
+                        <p class="card-desc">NT$1,200 每瓶<small>6 瓶 NT$6,480</small></p>
+                        <a class="card-line" href="https://line.me/R/oaMessage/%40thegs17/?%E6%83%B3%E8%A9%A2%E5%95%8F%E3%80%8CSaicho%20750ml%20%E8%8C%89%E8%8E%89%E8%8A%B1%E4%B9%8B%E8%88%9E%E3%80%81%E5%A4%A7%E5%90%89%E5%B6%BA%E4%B9%8B%E8%8F%AF%E3%80%81%E7%84%99%E8%8C%B6%E4%B9%8B%E9%9F%BB%E3%80%81%E6%A1%82%E8%8A%B1%E4%B9%8B%E6%88%80%E3%80%8D" target="_blank" rel="noopener">LINE 詢問<span class="visually-hidden">：Saicho 750ml 茉莉花之舞、大吉嶺之華、焙茶之韻、桂花之戀（另開視窗）</span></a>
+                    </div>
+                </li>
+            </ul>
+            <p class="visually-hidden" id="filterStatus" role="status" aria-live="polite"></p>
+            <p class="empty-state" id="emptyState" hidden>這個分類目前沒有上架酒款，歡迎<a href="https://lin.ee/ZXi6eYP" target="_blank" rel="noopener">透過官方 LINE 詢問<span class="visually-hidden">（另開視窗）</span></a>。</p>
+        </div>
+
+        <p class="price-note">價格為參考售價，實際供貨、價格與年份以官方 LINE 回覆為準。<br>本網站僅提供酒款資訊與諮詢，不提供線上交易。</p>
     </main>
 
-     <!-- 2. 大圖 Lightbox 預覽視窗 -->
-    <div id="image-lightbox" class="lightbox-overlay">
-        <span class="lightbox-close">&times;</span>
-        <img class="lightbox-content" id="lightbox-img" alt="大圖預覽">
+    <!-- 大圖預覽 -->
+    <div id="image-lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="酒款大圖">
+        <button class="lightbox-close" type="button" aria-label="關閉大圖">&times;</button>
+        <img class="lightbox-content" id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" hidden>
     </div>
 
-    <!--年齡驗證 Pop-up 遮罩層-->
-    <div id="age-modal" class="age-modal-overlay">
+    <!-- 年齡驗證視窗 -->
+    <div id="age-modal" class="age-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="age-title" aria-describedby="age-desc">
         <div class="age-modal-box">
-            <h2>你是否已年滿十八歲？</h2>
+            <h2 id="age-title" class="age-title">是否已年滿 18 歲？</h2>
             <p class="age-warning-title">The Gentleman's Sanctuary｜紳室</p>
-            <p class="age-desc">依《菸酒管理法》及《菸害防制法》相關法令規定<br>本網站/表單僅提供產品資訊諮詢<br>不提供線上直接交易或無年齡驗證之販售<br>本人已閱讀並同意相關規範，且確認已年滿 18 歲。</p>
+            <p id="age-desc" class="age-desc">依《菸酒管理法》規定，未滿十八歲，不得飲酒。<br>本網站僅提供酒款資訊與諮詢，不提供線上交易。<br>請確認已年滿 18 歲後再繼續瀏覽。</p>
             <div class="age-btn-group">
-                <button id="btn-decline" class="age-btn decline">未滿 18 歲（離開）</button>
-                <button id="btn-accept" class="age-btn accept">我已滿 18 歲</button>
+                <button id="btn-decline" class="age-btn decline" type="button">未滿 18 歲（離開）</button>
+                <button id="btn-accept" class="age-btn accept" type="button">我已滿 18 歲，進入網站</button>
             </div>
+            <p id="age-decline-msg" class="age-decline-msg" role="status" hidden></p>
+            <p class="age-modal-warning">禁止酒駕　飲酒過量，有害健康</p>
         </div>
     </div>
-    
 
-    <!--右側懸浮詢價按鈕-->
-    <a href="https://lin.ee/ZXi6eYP" target="_blank" class="float-inquiry-btn">
-        <img src="../images/LINE.png" alt="Line@" class="inquiry-icon">
-        <span class="inquiry-text">詢價酒款</span>
-    </a>
+    <!-- 右下角：LINE 詢價 -->
+    <aside aria-label="LINE 詢價">
+        <a href="https://lin.ee/ZXi6eYP" target="_blank" rel="noopener" class="float-inquiry-btn">
+            <img src="../images/opt/line-64.png" alt="" class="inquiry-icon" width="22" height="22">
+            <span class="inquiry-text">LINE 詢價</span><span class="visually-hidden">（另開視窗）</span>
+        </a>
+    </aside>
 
-    <!--底部固定法規警語-->
-    <div class="fixed-footer-warning">
-        禁止酒駕。未滿十八歲，不得飲酒
-    </div>
+    <!-- 底部固定法規警語（菸酒管理法） -->
+    <aside class="fixed-footer-warning" aria-label="飲酒警語">
+        <span>禁止酒駕</span><span>飲酒過量，有害健康</span><span>未滿十八歲，不得飲酒</span>
+    </aside>
 
-     <!--網頁底部 Footer-->
+    <!-- 頁尾 -->
     <footer class="site-footer">
         <div class="footer-container">
-        
-            <!-- 左側：About Us -->
             <div class="footer-col footer-about">
-                <h4 class="footer-title">About Us</h4>
-                <p>我不追逐流行的標籤，每一支都親自品飲<br>看的是杯中的表現，以及價格是否相稱<br>為日常、送禮與企業贈禮，找到適合那一刻的酒</p>
+                <h2 class="footer-title">About Us</h2>
+                <p>我不追逐流行的標籤，每一支都親自品飲<br>看的是杯中的表現，以及價格是否相稱<br>為日常、送禮與企業贈禮，<br>找到適合那一刻的酒。</p>
             </div>
-
-            <!-- 中間：聯絡與營業時間資訊 -->
             <div class="footer-col footer-info">
-                <h4 class="footer-title">Contact Us</h4>
+                <h2 class="footer-title">Contact Us</h2>
                 <p>歡迎透過 E-Mail 或官方 LINE 與我們聯繫</p>
-                <p>E-Mail：gentlemansanctuary17@gmail.com</p>
-                <p>官方 LINE 帳號： <a href="https://lin.ee/ZXi6eYP">@thegs17</a></p>
+                <p>E-Mail：<a href="mailto:gentlemansanctuary17@gmail.com">gentlemansanctuary17@gmail.com</a></p>
+                <p>官方 LINE：<a href="https://lin.ee/ZXi6eYP" target="_blank" rel="noopener">@thegs17<span class="visually-hidden">（另開視窗）</span></a></p>
             </div>
-
-            <!-- 右側：社群連結 -->
             <div class="footer-col footer-social-wrap">
-                <h4 class="footer-title">Follow Us</h4>
+                <h2 class="footer-title">Follow Us</h2>
                 <div class="footer-social">
-                    <!-- Instagram -->
-                    <a href="https://www.instagram.com/gentleman_sanctuary_17/" target="_blank" class="social-circle" title="Instagram">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <a href="https://www.instagram.com/gentleman_sanctuary_17/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram（另開視窗）">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
                     </a>
-                    
-                    <!-- LINE -->
-                    <a href="https://lin.ee/ZXi6eYP" target="_blank" class="social-circle" title="LINE">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+                    <a href="https://lin.ee/ZXi6eYP" target="_blank" rel="noopener" class="social-circle" aria-label="官方 LINE（另開視窗）">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
                     </a>
-                    
-                    <!-- E-mail 圓形圖示 -->
-                    <a href="mailto:gentlemansanctuary17@gmail.com" class="social-circle" title="E-mail 聯繫">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    <a href="mailto:gentlemansanctuary17@gmail.com" class="social-circle" aria-label="寄 E-Mail 給我們">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
                     </a>
                 </div>
             </div>
-
         </div>
-        <!-- 底部版權線 -->
         <div class="footer-bottom">
-            <p>© 2026 The Gentleman's Sanctuary｜紳室 晁品洋行. 版權所有</p>
+            <p>© 2026 The Gentleman's Sanctuary｜紳室　<span class="nowrap">晁品洋行</span>　版權所有</p>
+            <p><a href="./privacy.html">隱私權政策</a></p>
         </div>
     </footer>
 
-    <script src="../js/main.js">
-    </script>
+    <script src="../js/main.js" defer></script>
 </body>
+</html>

@@ -1,48 +1,72 @@
-main {
-    margin-top: 40px;
-    min-height: 1200px;
-}
-
+/* ================= 商務合作頁、送出成功頁、隱私權政策、404 ================= */
 .biz-wrap {
     max-width: 760px;
     margin: 20px auto 0;
     padding: 0 20px;
 }
-
 .biz-head {
     text-align: center;
     margin-bottom: 28px;
 }
-.biz-head h2 {
-    color: rgba(20, 38, 57);
+.biz-head h1 {
+    color: var(--navy);
+    font-family: var(--font-serif);
     font-size: 2rem;
     letter-spacing: 5px;
     margin-bottom: 14px;
 }
 .biz-head p {
-    color: rgba(74, 95, 116);
+    color: var(--slate);
     font-size: 1rem;
-    font-family: 'Noto Serif TC', serif;
+    font-family: var(--font-serif);
     line-height: 1.9;
     letter-spacing: 1px;
 }
+.biz-services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 0 0 28px;
+    list-style: none;
+}
+.biz-services li {
+    padding: 16px 14px;
+    background: rgba(163, 171, 180, 0.55);
+    border-radius: 10px;
+    text-align: center;
+    font-family: var(--font-serif);
+    color: var(--navy);
+    line-height: 1.6;
+}
+.biz-services li strong {
+    display: block;
+    margin-bottom: 4px;
+    letter-spacing: 2px;
+}
+.biz-services li span {
+    font-size: 0.9rem;
+}
 
 .biz-form {
-    background: rgba(163, 171, 180);
-    border: 1px solid rgba(219, 219, 219);
+    background: var(--mist);
+    border: 1px solid rgba(255, 255, 255, 0.55);
     border-radius: 12px;
     padding: 32px;
     box-shadow: 0 8px 24px rgba(20, 38, 57, 0.08);
 }
-
+.biz-required-note {
+    margin-bottom: 18px;
+    font-family: var(--font-serif);
+    font-size: 0.88rem;
+    color: var(--navy);
+}
 .biz-field {
     margin-bottom: 20px;
 }
-.biz-field label,
-.biz-field .biz-label {
+.biz-field label {
     display: block;
-    color: rgba(20, 38, 57);
-    font-family: 'Noto Serif TC', serif;
+    color: var(--navy);
+    font-family: var(--font-serif);
     font-size: 1rem;
     font-weight: 700;
     letter-spacing: 1px;
@@ -51,9 +75,8 @@ main {
 .biz-field .biz-opt {
     font-weight: 400;
     font-size: 0.85rem;
-    color: rgba(74, 95, 116);
+    color: var(--navy);
 }
-
 .biz-row {
     display: flex;
     gap: 20px;
@@ -73,11 +96,11 @@ main {
     appearance: none;
     width: 100%;
     background: rgba(239, 233, 215, 0.95);
-    color: rgba(20, 38, 57);
-    border: 1px solid rgba(74, 95, 116);
+    color: var(--navy);
+    border: 1px solid var(--navy);
     border-radius: 8px;
     padding: 12px 14px;
-    font-family: 'Noto Serif TC', serif;
+    font-family: var(--font-serif);
     font-size: 16px;
     line-height: 1.5;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -86,18 +109,23 @@ main {
     min-height: 160px;
     resize: vertical;
 }
+.biz-form ::placeholder {
+    color: #56677a;
+    opacity: 1;
+}
 .biz-form select {
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' fill='none' stroke='%23142639' stroke-width='2'/></svg>");
     background-repeat: no-repeat;
     background-position: right 14px center;
     padding-right: 38px;
 }
-.biz-form input:focus,
-.biz-form select:focus,
-.biz-form textarea:focus {
-    outline: none;
-    border-color: #d4af37;
-    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25);
+.biz-form input:focus-visible,
+.biz-form select:focus-visible,
+.biz-form textarea:focus-visible {
+    border-color: var(--navy);
+    outline: 3px solid var(--navy);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 6px var(--gold);
 }
 
 /* 防垃圾訊息的隱藏欄位，真人看不到 */
@@ -117,117 +145,160 @@ main {
 }
 .biz-consent input[type="checkbox"] {
     flex-shrink: 0;
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
     margin-top: 3px;
-    accent-color: rgba(20, 38, 57);
+    accent-color: var(--navy);
 }
 .biz-consent label {
-    color: rgba(20, 38, 57);
-    font-family: 'Noto Serif TC', serif;
-    font-size: 0.9rem;
+    color: var(--navy);
+    font-family: var(--font-serif);
+    font-size: 0.92rem;
     line-height: 1.7;
-    font-weight: 400;
     letter-spacing: 0.5px;
+}
+.biz-consent a {
+    color: var(--navy);
+    font-weight: 700;
+    text-underline-offset: 3px;
 }
 
 .biz-submit {
-    -webkit-appearance: none;
-    appearance: none;
     display: block;
     width: 100%;
-    min-height: 48px;
-    background: rgba(20, 38, 57);
-    color: rgb(239, 233, 215);
-    border: 1px solid rgba(20, 38, 57);
+    min-height: 50px;
+    background: var(--navy);
+    color: var(--cream);
+    border: 1px solid var(--navy);
     border-radius: 30px;
     padding: 12px 24px;
-    font-family: 'Noto Serif TC', serif;
+    font-family: var(--font-serif);
     font-size: 1.05rem;
     font-weight: 700;
     letter-spacing: 4px;
     cursor: pointer;
-    touch-action: manipulation;
     transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
 }
 .biz-submit:hover {
-    background: rgba(212, 175, 55);
-    color: rgba(20, 38, 57);
-    border-color: rgba(212, 175, 55);
-    -webkit-transform: translateY(-2px);
+    background: var(--gold);
+    color: var(--navy);
+    border-color: var(--gold);
     transform: translateY(-2px);
-}
-.biz-submit:disabled {
-    opacity: 0.6;
-    cursor: wait;
 }
 
 .biz-note {
     margin-top: 14px;
     text-align: center;
-    color: rgba(20, 38, 57);
-    font-family: 'Noto Serif TC', serif;
-    font-size: 0.85rem;
+    color: var(--navy);
+    font-family: var(--font-serif);
+    font-size: 0.88rem;
     line-height: 1.7;
 }
+.biz-note a {
+    color: var(--navy);
+    font-weight: 700;
+    text-underline-offset: 3px;
+}
 
-/* 送出成功頁 */
+/* 送出成功頁、404 */
 .biz-success {
     text-align: center;
     padding: 48px 24px;
 }
-.biz-success h2 {
-    color: rgba(20, 38, 57);
+.biz-success h1 {
+    color: var(--navy);
+    font-family: var(--font-serif);
     font-size: 1.8rem;
     letter-spacing: 4px;
     margin-bottom: 16px;
 }
 .biz-success p {
-    color: rgba(74, 95, 116);
-    font-family: 'Noto Serif TC', serif;
+    color: var(--slate);
+    font-family: var(--font-serif);
     line-height: 1.9;
     letter-spacing: 1px;
     margin-bottom: 28px;
 }
-.biz-back {
-    display: inline-block;
-    background: rgba(20, 38, 57);
-    color: rgb(239, 233, 215);
-    text-decoration: none;
-    border-radius: 30px;
-    padding: 12px 32px;
-    font-family: 'Noto Serif TC', serif;
-    letter-spacing: 3px;
-    transition: background-color 0.3s ease, color 0.3s ease;
-}
-.biz-back:hover {
-    background: rgba(212, 175, 55);
-    color: rgba(20, 20, 19);
+.biz-success .cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
 }
 
-/* ================= 手機響應式 & iPhone (!important) ================= */
+/* 隱私權政策 */
+.policy {
+    max-width: 820px;
+    margin: 20px auto 0;
+    padding: 36px 40px;
+    background: rgba(239, 233, 215, 0.6);
+    border-radius: 12px;
+    font-family: var(--font-serif);
+    color: var(--navy);
+    line-height: 1.95;
+    letter-spacing: 0.5px;
+}
+.policy h1 {
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+.policy .policy-date {
+    text-align: center;
+    color: var(--slate);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+.policy h2 {
+    margin: 26px 0 8px;
+    font-size: 1.15rem;
+    letter-spacing: 2px;
+}
+.policy p,
+.policy li {
+    font-size: 1rem;
+}
+.policy ul {
+    padding-left: 1.4em;
+}
+.policy a {
+    color: var(--navy);
+    font-weight: 700;
+    text-underline-offset: 3px;
+}
+
 @media (max-width: 768px) {
-    main {
-        margin-top: 16px !important;
-        min-height: auto !important;
-        width: 100% !important;
-    }
     .biz-wrap {
-        padding: 0 12px !important;
+        padding: 0 12px;
     }
-    .biz-head h2 {
-        font-size: 1.5rem !important;
-        letter-spacing: 3px !important;
+    .biz-head h1 {
+        font-size: 1.5rem;
+        letter-spacing: 3px;
     }
     .biz-head p {
-        font-size: 0.95rem !important;
-        line-height: 1.8 !important;
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+    .biz-services {
+        grid-template-columns: 1fr;
     }
     .biz-form {
-        padding: 22px 16px !important;
+        padding: 22px 16px;
     }
     .biz-row {
-        flex-direction: column !important;
-        gap: 0 !important;
+        flex-direction: column;
+        gap: 0;
     }
+    .policy {
+        margin: 12px 12px 0;
+        padding: 24px 18px;
+    }
+    .policy h1 {
+        font-size: 1.45rem;
+    }
+}
+
+.policy a {
+    overflow-wrap: anywhere;
 }

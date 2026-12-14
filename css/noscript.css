@@ -1,0 +1,24 @@
+/* 瀏覽器關閉 JavaScript 時：年齡視窗無法操作，改成不擋住內容（警語與頁面說明仍在） */
+.age-modal-overlay {
+    display: none !important;
+}
+
+/* 沒有 JavaScript 時，手機選單直接展開，不顯示無作用的選單按鈕 */
+.menu-btn {
+    display: none !important;
+}
+.top-header-wrap .nav-menu ul {
+    position: static !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+}
+/* 沒有 JavaScript 時分類頁籤與放大功能無作用，隱藏頁籤、取消放大游標 */
+.tabs-container {
+    display: none !important;
+}
+.card-img-wrap button.zoom {
+    cursor: default;
+    pointer-events: none;
+}
